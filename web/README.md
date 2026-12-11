@@ -55,7 +55,6 @@ todas las apariciones, y no debe quedar ninguna del dominio anterior.
 
 - Tarjetas: José Manuel Quiñones (Fundador & CEO) y Alberto Rojas
   (Cofundador & COO), retratos cuadrados.
-- Debajo, la foto del directorio: los dos juntos.
 - Los archivos viven en `src/assets/fotos/` (JPG + WebP), **no en `public/`**:
   así Vite les agrega un hash al nombre. El `.htaccess` cachea las imágenes un
   año como inmutables, de modo que una foto de `public/` reemplazada con el
