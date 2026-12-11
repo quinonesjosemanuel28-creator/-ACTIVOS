@@ -16,9 +16,8 @@ export default defineConfig({
         legal: resolve(__dirname, 'legal.html'),
       },
       output: {
-        // Three.js en su propio chunk: se carga diferido solo si el hero 3D monta.
+        // GSAP en su propio chunk: se carga diferido solo si hay animaciones.
         manualChunks(id) {
-          if (id.includes('node_modules/three')) return 'three';
           if (id.includes('node_modules/gsap')) return 'gsap';
         },
       },

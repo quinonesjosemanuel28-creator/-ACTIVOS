@@ -44,7 +44,10 @@
     "logo": "https://plusactivosholding.com/logo.svg",
     "description": "Holding financiero del mercado alternativo latinoamericano: formación, capital, estructura legal y tecnología integrados en un solo ecosistema.",
     "email": "contacto@masactivosholding.com",
-    "founder": { "@type": "Person", "name": "José Manuel Quiñones" },
+    "founder": [
+      { "@type": "Person", "name": "José Manuel Quiñones", "jobTitle": "CEO Fundador" },
+      { "@type": "Person", "name": "Alberto Rojas", "jobTitle": "CEO Cofundador" }
+    ],
     "areaServed": "Latinoamérica",
     "department": [
       { "@type": "Organization", "name": "Activos Academy" },
@@ -119,19 +122,40 @@
           </ul>
         </div>
 
-        <!-- Escena 3D (se monta diferida) con fallback estático del isotipo -->
-        <div class="hero-visual" id="hero-visual" aria-hidden="true">
-          <svg class="hero-fallback" id="hero-fallback" viewBox="0 0 240 240" fill="none" role="img" aria-hidden="true">
-            <defs>
-              <linearGradient id="hero-gold" x1="50" y1="20" x2="190" y2="230" gradientUnits="userSpaceOnUse">
-                <stop stop-color="#C9A961"/><stop offset="1" stop-color="#B8902F"/>
-              </linearGradient>
-            </defs>
-            <rect x="30" y="30" width="180" height="180" rx="44" fill="url(#hero-gold)" opacity="0.16"/>
-            <rect x="52" y="52" width="136" height="136" rx="34" fill="url(#hero-gold)"/>
-            <rect x="110" y="82" width="20" height="76" rx="5" fill="#0A1F44"/>
-            <rect x="82" y="110" width="76" height="20" rx="5" fill="#0A1F44"/>
-          </svg>
+        <!-- Fundadores (las fotos van en src/assets/fotos: Vite les agrega hash) -->
+        <div class="hero-visual" id="hero-visual">
+          <figure class="founder-card" data-hero="founder">
+            <picture>
+              <source srcset="/src/assets/fotos/jose-quinones.webp" type="image/webp" />
+              <img src="/src/assets/fotos/jose-quinones.jpg" alt="José Manuel Quiñones junto al banner de +Activos Holding" width="640" height="800" fetchpriority="high" />
+            </picture>
+            <figcaption>
+              <strong>José Manuel Quiñones</strong>
+              <span>CEO Fundador · +Activos</span>
+            </figcaption>
+          </figure>
+          <figure class="founder-card founder-card-offset" data-hero="founder">
+            <picture>
+              <source srcset="/src/assets/fotos/alberto-rojas.webp" type="image/webp" />
+              <img src="/src/assets/fotos/alberto-rojas.jpg" alt="Alberto Rojas junto al banner de +Activos Holding" width="480" height="600" />
+            </picture>
+            <figcaption>
+              <strong>Alberto Rojas</strong>
+              <span>CEO Cofundador · +Activos Holding</span>
+            </figcaption>
+          </figure>
+          <span class="founders-badge" aria-hidden="true">
+            <svg viewBox="0 0 48 48" width="44" height="44" fill="none">
+              <defs>
+                <linearGradient id="badge-gold" x1="10" y1="4" x2="38" y2="46" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#C9A961"/><stop offset="1" stop-color="#B8902F"/>
+                </linearGradient>
+              </defs>
+              <rect x="2" y="2" width="44" height="44" rx="11" fill="url(#badge-gold)"/>
+              <rect x="21" y="11" width="6" height="26" rx="1.6" fill="#0A1F44"/>
+              <rect x="11" y="21" width="26" height="6" rx="1.6" fill="#0A1F44"/>
+            </svg>
+          </span>
         </div>
       </div>
     </section>
@@ -410,23 +434,22 @@
         <!-- Equipo directivo -->
         <div class="team" data-reveal-group>
           <h3 class="team-title">Equipo directivo</h3>
-          <div class="team-grid">
-            <article class="person">
-              <span class="person-photo">
-                <picture>
-                  <source srcset="/fundador.webp" type="image/webp" />
-                  <img src="/fundador.jpg" alt="Retrato de José Manuel Quiñones" loading="lazy" width="878" height="988" />
-                </picture>
-              </span>
-              <h4>José Manuel Quiñones</h4>
-              <p>Fundador &amp; CEO</p>
-            </article>
-            <article class="person">
-              <span class="person-photo person-placeholder" aria-hidden="true">AR</span>
-              <h4>Alberto Rojas</h4>
-              <p>Cofundador &amp; COO</p>
-            </article>
-          </div>
+          <figure class="team-photo">
+            <picture>
+              <source type="image/webp" srcset="/src/assets/fotos/directorio-800.webp 800w, /src/assets/fotos/directorio.webp 1600w" sizes="(max-width: 860px) 100vw, 812px" />
+              <img src="/src/assets/fotos/directorio.jpg" srcset="/src/assets/fotos/directorio-800.jpg 800w, /src/assets/fotos/directorio.jpg 1600w" sizes="(max-width: 860px) 100vw, 812px" alt="Alberto Rojas y José Manuel Quiñones junto al banner de +Activos Holding" loading="lazy" width="1600" height="1067" />
+            </picture>
+            <figcaption class="team-names">
+              <div class="person">
+                <h4>Alberto Rojas</h4>
+                <p>CEO Cofundador · +Activos Holding</p>
+              </div>
+              <div class="person">
+                <h4>José Manuel Quiñones</h4>
+                <p>CEO Fundador · +Activos</p>
+              </div>
+            </figcaption>
+          </figure>
         </div>
       </div>
     </section>

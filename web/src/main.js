@@ -3,7 +3,7 @@ import './styles.css';
 // ============================================================
 // +Activos Holding — main.js
 // Navegación, menú mobile accesible, count-ups, formulario y
-// carga condicional de motion (GSAP) y de la escena 3D del hero.
+// carga condicional de motion (GSAP).
 // ============================================================
 
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -125,38 +125,4 @@ document.getElementById('contact-form')?.addEventListener('submit', (e) => e.pre
 /* ---------- Motion 2D (GSAP) ---------- */
 if (!reducedMotion) {
   import('./motion.js').then((m) => m.init());
-} else {
-  // Sin animaciones: el fallback estático del hero queda visible.
-  document.getElementById('hero-visual')?.classList.add('static');
 }
-
-/* ---------- Escena 3D del hero: diferida, con fallbacks ---------- */
-function webglAvailable() {
-  try {
-    const c = document.createElement('canvas');
-    return !!(c.getContext('webgl2') || c.getContext('webgl'));
-  } catch {
-    return false;
-  }
-}
-
-window.addEventListener('load', () => {
-  const visual = document.getElementById('hero-visual');
-  if (!visual) return;
-
-  const wantsStatic =
-    reducedMotion || // accesibilidad primero
-    mqMobile.matches || // mobile: fallback estático (batería y LCP)
-    !webglAvailable();
-
-  if (wantsStatic) {
-    visual.classList.add('static');
-    return;
-  }
-
-  // Desktop con pocos núcleos → versión reducida (solo el «+», sin nodos).
-  const reduced = (navigator.hardwareConcurrency ?? 8) <= 4;
-  import('./hero3d.js')
-    .then((m) => m.init(visual, { reduced }))
-    .catch(() => visual.classList.add('static'));
-});

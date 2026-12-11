@@ -7,7 +7,7 @@ Copy aprobado (julio 2026) · Manual de Marca v1.0 · Vite + vanilla JS.
 
 - **Vite** (build estático en `/dist`)
 - **HTML/CSS/JS vanilla** — sin frameworks de UI
-- **GSAP + ScrollTrigger** (motion 2D) · **Three.js** (solo la escena del hero)
+- **GSAP + ScrollTrigger** (motion 2D)
 - **Satoshi** variable self-hosted (`public/fonts/`, un solo woff2 cubre 300–900)
 
 ## Comandos
@@ -40,16 +40,19 @@ el dominio en estos 3 lugares y rebuildear:
 Verificación: `grep -rn "plusactivosholding" index.html public/` debe listar
 todas las apariciones, y no debe quedar ninguna del dominio anterior.
 
-## Escena 3D del hero (la única del sitio)
+## Fotos de los fundadores
 
-- Isotipo «+» extruido (geometría procedural, sin GLTF ni texturas) con material
-  físico dorado + 4 nodos orbitando (uno por unidad) conectados por líneas.
-- Carga **diferida** después de `load`; nunca bloquea el primer render (el LCP es
-  el texto del hero).
-- Render pausado fuera del viewport y con la pestaña sin foco.
-- **Fallbacks**: `prefers-reduced-motion` → isotipo SVG estático y sin GSAP;
-  mobile (<768px) o sin WebGL → SVG estático; desktop con ≤4 núcleos → escena
-  reducida (solo el «+»).
+- **Hero**: retratos de José Manuel Quiñones (CEO Fundador · +Activos) y
+  Alberto Rojas (CEO Cofundador · +Activos Holding), unidos por el isotipo «+».
+  Reemplazan la escena 3D de Three.js (diciembre 2026).
+- **Equipo directivo**: la foto de los dos juntos, con los nombres alineados a
+  cada uno (Alberto a la izquierda, José a la derecha).
+- Los archivos viven en `src/assets/fotos/` (JPG + WebP), **no en `public/`**:
+  así Vite les agrega un hash al nombre. El `.htaccess` cachea las imágenes un
+  año como inmutables, de modo que una foto de `public/` reemplazada con el
+  mismo nombre no se vería en los navegadores que ya la tienen.
+- Recortes: retratos 4:5 (José 640×800, Alberto 480×600, el tamaño del
+  original) · directorio 3:2 en 800 y 1600 px de ancho (`srcset`).
 
 ## Contenido
 
@@ -62,7 +65,7 @@ gestores · **4** unidades.
 
 - [ ] Anclas del menú llegan a su sección (`#ecosistema` `#academy` `#financiera` `#legal` `#software` `#quienes-somos` `#contacto`)
 - [ ] Copy idéntico al aprobado
-- [ ] 3D en desktop · fallback en mobile y con reduced-motion
+- [ ] Fotos de los fundadores en el hero y del directorio, en desktop y mobile
 - [ ] Count-ups una sola vez: +3 · 1 · +200 · 4
 - [ ] `grep -r "blanchedalmond" dist/` → sin resultados
 - [ ] Lighthouse mobile ≥ 85 · desktop ≥ 90
