@@ -20,9 +20,15 @@ function heroSequence() {
     .from('[data-hero="sub"]', { y: 20, autoAlpha: 0, duration: 0.6 }, '-=0.35')
     .from('[data-hero="ctas"] .btn', { y: 16, autoAlpha: 0, duration: 0.5, stagger: 0.08 }, '-=0.3')
     .from('.hero-stats li', { y: 14, autoAlpha: 0, duration: 0.5, stagger: 0.08 }, '-=0.25')
-    // Fundadores: entran después del título, a la par del resto del texto.
-    .from('[data-hero="founder"]', { y: 28, autoAlpha: 0, duration: 0.8, stagger: 0.14 }, 0.6)
-    .from('.founders-badge', { scale: 0.6, autoAlpha: 0, duration: 0.5, ease: 'back.out(2)' }, '>-0.2');
+    .add(() => {
+      // El texto SIEMPRE primero: recién acá puede entrar el 3D (o el fallback).
+      window.__heroTextDone = true;
+      window.dispatchEvent(new CustomEvent('hero:textdone'));
+      const visual = document.getElementById('hero-visual');
+      if (visual?.classList.contains('static')) {
+        gsap.fromTo('.hero-fallback', { autoAlpha: 0, scale: 0.94 }, { autoAlpha: 1, scale: 1, duration: 0.8, ease: EASE });
+      }
+    });
   return tl;
 }
 
