@@ -393,7 +393,7 @@ button { font: inherit; color: inherit; }
 
 /* 07 · Nosotros */
 .founder-grid { display: grid; gap: 28px; align-items: center; margin-top: var(--s-7); }
-.founder-photo { border-radius: var(--radius); overflow: hidden; max-width: 340px; }
+.founder-photo { border-radius: var(--radius); overflow: hidden; max-width: 460px; }
 .founder-photo img { width: 100%; height: auto; }
 .quote-text { font-size: clamp(22px, 3.4vw, 30px); font-weight: 700; line-height: 1.35; }
 .quote-l { display: block; }

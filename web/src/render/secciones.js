@@ -425,8 +425,8 @@ export function nosotros(d) {
       <div class="container founder-grid">
         <figure class="founder-photo" data-parallax>
           <picture>
-            <source srcset="/fundador.webp" type="image/webp" />
-            <img src="/fundador.jpg" alt="José Manuel Quiñones, fundador y CEO de +Activos Holding, frente a la Catedral de La Plata" loading="lazy" decoding="async" width="878" height="988" />
+            <source srcset="/fundador-evento.webp" type="image/webp" />
+            <img src="/fundador-evento.jpg" alt="José Manuel Quiñones, fundador y CEO de +Activos Holding, de cuerpo entero junto al roll-up de la marca en un evento nacional de la comunidad" loading="lazy" decoding="async" width="1000" height="1178" />
           </picture>
         </figure>
         <blockquote class="founder-quote" data-quote>
