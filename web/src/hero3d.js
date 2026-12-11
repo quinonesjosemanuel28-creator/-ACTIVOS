@@ -236,7 +236,7 @@ export function init(container, { reduced = false } = {}) {
     autoAlpha: 0,
     scale: 0.92,
     ease: 'none',
-    scrollTrigger: { trigger: '#hero', start: '12% top', end: 'bottom 25%', scrub: true },
+    scrollTrigger: { trigger: '#inicio', start: '12% top', end: 'bottom 25%', scrub: true },
   });
 
   play();
