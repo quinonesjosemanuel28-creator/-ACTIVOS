@@ -683,3 +683,6 @@ button { font: inherit; color: inherit; }
   .result-unit { min-height: 2.9em; align-items: flex-start; }
   .results-secondary { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
 }
+
+/* El email es largo: que corte limpio en pantallas angostas */
+.contact-channels a, .footer-email { overflow-wrap: anywhere; }

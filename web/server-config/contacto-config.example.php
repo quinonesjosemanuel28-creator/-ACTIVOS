@@ -15,7 +15,7 @@ return [
 
     // Destino por perfil. '*' se usa para cualquier perfil sin destino propio.
     'destinos' => [
-        '*'         => 'contacto@plusactivosholding.com',
+        '*'         => 'holdingmasactivos@xn--estherxfusin-bib.com', // = holdingmasactivos@estherxfusión.com (dominio con tilde, en ASCII)
         // 'inversion' => 'direccion@plusactivosholding.com',
         // 'alianza'   => 'direccion@plusactivosholding.com',
         // 'prensa'    => 'prensa@plusactivosholding.com',

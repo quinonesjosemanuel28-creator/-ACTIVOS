@@ -33,12 +33,12 @@
     "notaValidacion": "Misión, visión y valores redactados a partir del propósito declarado. No hay un documento oficial firmado: confirmar o reemplazar por la versión del Manual de Marca."
   },
   "contacto": {
-    "email": "",
-    "emailNota": "Pendiente. contacto@masactivosholding.com (el mail actual) usa un dominio que no existe y rebota. Crear una casilla en plusactivosholding.com y cargarla acá y en el config del servidor.",
+    "email": "holdingmasactivos@estherxfusión.com",
+    "emailNota": "Verificado el 12/12/2026: el dominio estherxfusión.com (con tilde; en ASCII xn--estherxfusin-bib.com) tiene MX de Google Workspace. Sin tilde (estherxfusion.com) NO existe. Los enlaces mailto usan la forma ASCII para que funcionen en todos los clientes.",
     "whatsapp": "",
     "redes": [],
     "endpoint": "/api/contacto.php",
-    "validar": true
+    "validar": false
   },
   "analitica": {
     "ga4": "",

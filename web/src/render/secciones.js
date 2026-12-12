@@ -5,11 +5,17 @@
 // ============================================================
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
+import { domainToASCII } from 'node:url';
 
 const MAPA = JSON.parse(readFileSync(resolve(import.meta.dirname, '../data/latam-map.json'), 'utf8'));
 
 const esc = (s = '') =>
   String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+/** Email con dominio internacional (ej. con tilde) → forma ASCII para mailto y datos estructurados. */
+const emailAscii = (e = '') => {
+  const [u, dom] = e.split('@');
+  return dom ? `${u}@${domainToASCII(dom)}` : e;
+};
 const miles = (n) => new Intl.NumberFormat('es-AR').format(n);
 const unidadPorId = (d, id) => d.unidades.find((u) => u.id === id);
 
@@ -46,7 +52,7 @@ export function seo(d) {
     logo: `${d.org.url}logo.svg`,
     slogan: d.org.eslogan,
     description: desc,
-    ...(d.contacto.email ? { email: d.contacto.email } : {}),
+    ...(d.contacto.email ? { email: emailAscii(d.contacto.email) } : {}),
     founder: { '@type': 'Person', name: 'José Manuel Quiñones', jobTitle: 'Fundador & CEO' },
     areaServed: d.paises.map((p) => ({ '@type': 'Country', name: p.nombre })),
     subOrganization: d.unidades.map((u) => ({ '@type': 'Organization', name: u.nombreCompleto })),
@@ -644,7 +650,7 @@ export function alianzas(d) {
 export function contacto(d) {
   const paises = ['Argentina', 'Bolivia', 'Chile', 'Colombia', 'Costa Rica', 'Ecuador', 'El Salvador', 'España', 'Estados Unidos', 'Guatemala', 'Honduras', 'México', 'Nicaragua', 'Panamá', 'Paraguay', 'Perú', 'República Dominicana', 'Uruguay', 'Venezuela', 'Otro'];
   const canales = [];
-  if (d.contacto.email) canales.push(`<li>Email: <a href="mailto:${esc(d.contacto.email)}">${esc(d.contacto.email)}</a></li>`);
+  if (d.contacto.email) canales.push(`<li>Email: <a href="mailto:${esc(emailAscii(d.contacto.email))}" data-track="email_contacto">${esc(d.contacto.email)}</a></li>`);
   if (d.contacto.whatsapp) canales.push(`<li>WhatsApp: <a href="https://wa.me/${esc(d.contacto.whatsapp.replace(/\D/g, ''))}" target="_blank" rel="noopener">${esc(d.contacto.whatsapp)}</a></li>`);
   return `<section class="section section-paper" id="contacto" aria-labelledby="con-title">
       <div class="container contact-grid">
@@ -751,7 +757,7 @@ export function footer(d) {
           <li><a href="/terminos.html">Términos y condiciones</a></li>
           <li><a href="/legal.html">Aviso legal</a></li>
         </ul>
-        ${d.contacto.email ? `<p class="footer-title footer-title-gap">Contacto</p><ul><li><a href="mailto:${esc(d.contacto.email)}">${esc(d.contacto.email)}</a></li></ul>` : ''}
+        ${d.contacto.email ? `<p class="footer-title footer-title-gap">Contacto</p><ul><li><a class="footer-email" href="mailto:${esc(emailAscii(d.contacto.email))}" data-track="email_footer">${esc(d.contacto.email)}</a></li></ul>` : ''}
         ${d.contacto.redes.length ? `<ul class="footer-social">${d.contacto.redes.map((r) => `<li><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.nombre)}</a></li>`).join('')}</ul>` : ''}
       </div>
     </div>
