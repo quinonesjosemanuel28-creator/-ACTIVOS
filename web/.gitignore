@@ -2,3 +2,7 @@ node_modules
 dist
 *.log
 .DS_Store
+
+# La raíz del repo ignora data/ (datos del dashboard). Acá sí se versiona:
+# src/data/ es la fuente única de contenido de la web.
+!src/data/

@@ -507,9 +507,24 @@ export function liderazgo(d) {
 }
 
 /* ---------------- 09 · Comunidad ---------------- */
+function fotoEvento(f, sizes) {
+  const base = `/src/assets/eventos/${f.archivo}`;
+  const multi = f.rol === 'portada';
+  const webp = multi ? `${base}-800.webp 800w, ${base}-1600.webp 1600w` : `${base}.webp`;
+  const jpg = multi ? `${base}-1600.jpg` : `${base}.jpg`;
+  const jpgSet = multi ? ` srcset="${base}-800.jpg 800w, ${base}-1600.jpg 1600w" sizes="${sizes}"` : '';
+  return `<picture>
+              <source type="image/webp" srcset="${webp}"${multi ? ` sizes="${sizes}"` : ''} />
+              <img src="${jpg}"${jpgSet} alt="${esc(f.alt)}" width="${f.ancho}" height="${f.alto}" loading="lazy" decoding="async" />
+            </picture>`;
+}
+
 export function comunidad(d) {
   const c = d.comunidad;
   const testimonios = c.testimonios.filter((t) => t.autorizado);
+  const portada = c.fotos.find((f) => f.rol === 'portada');
+  const impacto = c.fotos.find((f) => f.rol === 'impacto');
+  const programas = c.programas.filter((p) => p.mostrar !== false);
   return `<section class="section section-warm" id="comunidad" aria-labelledby="com-title">
       <div class="container">
         <div class="section-head">
@@ -517,6 +532,14 @@ export function comunidad(d) {
           <h2 class="title-xl" id="com-title" data-reveal>Empresarios que ya dieron el paso.</h2>
           <p class="lead" data-reveal>La comunidad de +Activos se encuentra en clases en vivo, rondas de negocios y encuentros presenciales donde se reconoce a quienes formalizaron su empresa.</p>
         </div>
+        ${
+          portada
+            ? `<figure class="community-photo" data-reveal>
+            ${fotoEvento(portada, '(min-width: 1240px) 1184px, 100vw')}
+            <figcaption>${esc(portada.pie)}</figcaption>
+          </figure>`
+            : ''
+        }
         <div class="community">
           <ol class="events" data-reveal-group>
             ${c.eventos
@@ -528,12 +551,15 @@ export function comunidad(d) {
             </li>`,
               )
               .join('')}
-            ${c.programas.map((p) => `<li class="event event-program"><p class="event-meta"><span>Programa</span> · En vivo</p><h3>${esc(p.titulo)}</h3><p>${esc(p.texto)}</p></li>`).join('')}
+            ${programas.map((p) => `<li class="event event-program"><p class="event-meta"><span>Programa</span> · En vivo</p><h3>${esc(p.titulo)}</h3><p>${esc(p.texto)}</p></li>`).join('')}
           </ol>
-          <figure class="impact" data-reveal>
-            <p class="impact-num">+80%</p>
-            <p class="impact-text">del primer grupo de 30 personas que validó el método vive hoy de su cartera.</p>
-            <figcaption>Grupo de validación del método · dato del fundador</figcaption>
+          <figure class="impact${impacto ? ' has-photo' : ''}" data-reveal>
+            ${impacto ? `<div class="impact-photo">${fotoEvento(impacto)}</div>` : ''}
+            <div class="impact-body">
+              <p class="impact-num">+80%</p>
+              <p class="impact-text">del primer grupo de 30 personas que validó el método vive hoy de su cartera.</p>
+              <figcaption>${impacto ? `${esc(impacto.pie)}. ` : ''}Dato del grupo de validación del método, informado por el fundador.</figcaption>
+            </div>
           </figure>
         </div>
         ${

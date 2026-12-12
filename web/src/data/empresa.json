@@ -1,0 +1,623 @@
+{
+  "_leeme": "Fuente única de datos corporativos del sitio. El HTML se genera en el build desde este archivo (ver plugins/render-html.js). No dupliques valores en el HTML: cambialos acá. 'validar: true' marca datos que deben confirmarse antes de publicar; el build los lista en consola.",
+  "_actualizado": "2026-12-11",
+  "org": {
+    "nombre": "+Activos Holding",
+    "nombreCorto": "Activos",
+    "eslogan": "Creando libertad.",
+    "dominio": "plusactivosholding.com",
+    "url": "https://plusactivosholding.com/",
+    "proposito": "Profesionalizar, digitalizar y transformar el mercado crediticio alternativo de Latinoamérica, para generar oportunidades y promover la inclusión financiera.",
+    "mision": "Convertir prestamistas informales en empresas financieras profesionales, sostenibles y escalables, integrando formación, estructura legal y contable, tecnología y capital.",
+    "vision": "Ser la infraestructura tecnológica y empresarial del mercado crediticio alternativo de Latinoamérica.",
+    "valores": [
+      {
+        "nombre": "Fe y determinación",
+        "texto": "Fijar el objetivo y sostenerlo el tiempo que haga falta."
+      },
+      {
+        "nombre": "Primero hacerlo",
+        "texto": "Enseñamos lo que operamos. El método nace de carteras reales."
+      },
+      {
+        "nombre": "Estructura antes que volumen",
+        "texto": "Crecer con contratos, procesos y control de riesgo."
+      },
+      {
+        "nombre": "Transparencia",
+        "texto": "Separar lo que hacemos hoy de lo que estamos construyendo."
+      }
+    ],
+    "fuente": "Prompt de rediseño (dic 2026) + perfil del fundador",
+    "validar": true,
+    "notaValidacion": "Misión, visión y valores redactados a partir del propósito declarado. No hay un documento oficial firmado: confirmar o reemplazar por la versión del Manual de Marca."
+  },
+  "contacto": {
+    "email": "",
+    "emailNota": "Pendiente. contacto@masactivosholding.com (el mail actual) usa un dominio que no existe y rebota. Crear una casilla en plusactivosholding.com y cargarla acá y en el config del servidor.",
+    "whatsapp": "",
+    "redes": [],
+    "endpoint": "/api/contacto.php",
+    "validar": true
+  },
+  "analitica": {
+    "ga4": "",
+    "nota": "Sin ID no se carga ningún script. Los eventos de conversión se emiten igual a window.dataLayer."
+  },
+  "metricas": [
+    {
+      "id": "trayectoria",
+      "prefijo": "+",
+      "valor": 8,
+      "sufijo": "",
+      "etiqueta": "años operando en el negocio financiero",
+      "fuente": "Perfil del fundador: trayectoria construida en 8 años (ago 2026)",
+      "fecha": "2026-08",
+      "validar": false
+    },
+    {
+      "id": "prestamistas",
+      "prefijo": "+",
+      "valor": 300,
+      "sufijo": "",
+      "etiqueta": "prestamistas y empresarios financieros en el ecosistema",
+      "fuente": "Declaración del fundador (oct 2026). Reemplaza al +200 de la web de julio.",
+      "fecha": "2026-10",
+      "validar": true,
+      "notaValidacion": "Definir el criterio de conteo (alumnos activos, históricos o comunidad) y fijar el número con la base de Academy."
+    },
+    {
+      "id": "clientes",
+      "prefijo": "+",
+      "valor": 1000,
+      "sufijo": "",
+      "etiqueta": "clientes atendidos por la operación financiera propia",
+      "fuente": "Historia del fundador: la financiera de +Activos escaló a más de 1.000 clientes",
+      "fecha": "2026-08",
+      "validar": true,
+      "notaValidacion": "Confirmar que se puede publicar y si es acumulado histórico."
+    },
+    {
+      "id": "paises",
+      "prefijo": "",
+      "valor": 3,
+      "sufijo": "",
+      "etiqueta": "países con clientes y aliados legales: Argentina, Colombia y México",
+      "fuente": "Áreas de expansión Colombia (nov 2026) y México (dic 2026)",
+      "fecha": "2026-12",
+      "validar": false
+    },
+    {
+      "id": "unidades",
+      "prefijo": "",
+      "valor": 4,
+      "sufijo": "",
+      "etiqueta": "unidades de negocio integradas",
+      "fuente": "Estructura del holding: Academy, Legal & Contable, Tecnología, Financiera",
+      "fecha": "2026-12",
+      "validar": false
+    }
+  ],
+  "mercado": {
+    "datos": [
+      {
+        "cifra": "3 de cada 10",
+        "texto": "adultos de América Latina y el Caribe todavía no tienen una cuenta financiera.",
+        "fuente": "Banco Mundial, Global Findex 2025 (comunicado del 16/07/2025: cerca del 70% de los adultos de la región tiene una cuenta).",
+        "url": "https://www.worldbank.org/en/news/press-release/2025/07/16/mobile-phone-technology-powers-saving-surge-in-developing-economies",
+        "fecha": "jul 2025"
+      },
+      {
+        "cifra": "Mitad y mitad",
+        "texto": "En las economías de ingreso bajo y medio, casi tantos deudores se financian solo de manera informal como con fuentes formales.",
+        "fuente": "Banco Mundial, Global Findex 2025, figura 3.2.1.",
+        "url": "https://www.worldbank.org/en/publication/globalfindex",
+        "fecha": "2025"
+      }
+    ],
+    "problemas": [
+      {
+        "id": "informalidad",
+        "titulo": "Informalidad",
+        "texto": "Préstamos de palabra, sin contratos ni pagarés que respalden el capital.",
+        "unidad": "legal"
+      },
+      {
+        "id": "metodo",
+        "titulo": "Falta de profesionalización",
+        "texto": "Se presta por intuición: sin análisis de crédito ni protocolos de cobranza.",
+        "unidad": "academy"
+      },
+      {
+        "id": "sistemas",
+        "titulo": "Sin procesos ni sistemas",
+        "texto": "Cuadernos y planillas que no escalan ni muestran la salud real de la cartera.",
+        "unidad": "tecnologia"
+      },
+      {
+        "id": "riesgo",
+        "titulo": "Riesgo mal gestionado",
+        "texto": "Mora detectada tarde, concentración de cartera y decisiones sin datos.",
+        "unidad": "tecnologia"
+      },
+      {
+        "id": "estructura",
+        "titulo": "Sin estructura empresarial",
+        "texto": "Sin sociedad, sin contabilidad y sin cumplimiento fiscal: un techo para crecer.",
+        "unidad": "legal"
+      },
+      {
+        "id": "capital",
+        "titulo": "Acceso a capital",
+        "texto": "Los bancos ven a la financiera chica como competencia y le restringen servicios.",
+        "unidad": "financiera"
+      }
+    ]
+  },
+  "unidades": [
+    {
+      "id": "academy",
+      "nombre": "Academy",
+      "nombreCompleto": "+Activos Academy",
+      "rol": "Formación",
+      "color": "#B8902F",
+      "colorTexto": "#8A6A1C",
+      "estado": "activa",
+      "etapa": 1,
+      "propuesta": "La puerta de entrada al ecosistema: formación con el método que nació de operar carteras reales.",
+      "problema": "El prestamista aprende a prueba y error, con capital propio en juego.",
+      "perfil": "Personas que quieren iniciarse en el negocio financiero y prestamistas que ya operan y buscan escalar.",
+      "soluciones": [
+        "Programas por etapa: desde la primera cartera hasta la financiera en escala",
+        "Planificación estratégica de 90 días con seguimiento",
+        "Bootcamp con clases en vivo: legal, contable, procesos, comercial y liderazgo",
+        "Comunidad y encuentros presenciales"
+      ],
+      "cta": {
+        "texto": "Conocer los programas",
+        "perfil": "servicios"
+      },
+      "fuente": "Escalera de programas (nov 2026) y Business Bootcamp (nov 2026)",
+      "validar": false
+    },
+    {
+      "id": "legal",
+      "nombre": "Legal & Contable",
+      "nombreCompleto": "+Activos Legal & Contable",
+      "rol": "Estructura",
+      "color": "#24503C",
+      "colorTexto": "#24503C",
+      "estado": "activa",
+      "etapa": 1,
+      "propuesta": "La actividad se convierte en empresa: cada operación con respaldo legal y contable.",
+      "problema": "Operar sin sociedad, sin contratos y sin contabilidad expone el capital y limita el crecimiento.",
+      "perfil": "Empresarios financieros que necesitan constituir su sociedad, blindar su operación y ordenar su contabilidad.",
+      "soluciones": [
+        "Constitución de sociedades y registro de marca",
+        "Contratos de mutuo, pagarés y modelos prendarios",
+        "Contabilidad y cumplimiento fiscal mensual",
+        "Cobranzas extrajudiciales",
+        "Equipos aliados en Colombia y México"
+      ],
+      "cta": {
+        "texto": "Formalizar mi empresa",
+        "perfil": "empresario"
+      },
+      "fuente": "Servicio Legal & Contable (ago 2026), expansión Colombia y México (nov–dic 2026)",
+      "validar": false
+    },
+    {
+      "id": "tecnologia",
+      "nombre": "Tecnología",
+      "nombreCompleto": "A+ Tecnología",
+      "rol": "Sistemas",
+      "color": "#2BB89C",
+      "colorTexto": "#17705D",
+      "estado": "activa",
+      "etapa": 2,
+      "propuesta": "Software propio para operar una financiera con datos: cartera, caja y cobranzas en tiempo real.",
+      "problema": "Sin sistema no hay control: la mora se ve tarde y el negocio no se puede delegar.",
+      "perfil": "Financieras en crecimiento y operaciones con más de 100 clientes que necesitan un sistema propio.",
+      "soluciones": [
+        "Plataforma SaaS de gestión de cartera, desde la web o el celular",
+        "Desarrollo de software a medida para financieras",
+        "Informes crediticios y cobranzas (línea Plus Cobranzas)",
+        "Análisis de crédito asistido por IA (en desarrollo)"
+      ],
+      "cta": {
+        "texto": "Ver la tecnología",
+        "href": "#tecnologia"
+      },
+      "fuente": "Perfil del fundador (nov 2026), plataforma de análisis crediticio (oct 2026)",
+      "validar": true,
+      "notaValidacion": "Confirmar nombre público de la unidad (A+ Tecnología / +Activos Tecnología) y del producto (ControlaPlus / Controla Plus). Confirmar si Plus Cobranzas se presenta como línea de Tecnología o como unidad propia."
+    },
+    {
+      "id": "financiera",
+      "nombre": "Financiera",
+      "nombreCompleto": "+Activos Financiera",
+      "rol": "Capital",
+      "color": "#3F65A6",
+      "colorTexto": "#3A5E9C",
+      "estado": "evolucion",
+      "etapa": 4,
+      "propuesta": "La financiera de las financieras: capital para que las empresas del ecosistema hagan crecer su cartera.",
+      "problema": "Los bancos ven a la financiera chica como competencia: su crecimiento queda limitado a su propio capital.",
+      "perfil": "Empresas financieras formalizadas dentro del ecosistema, con historial y procesos.",
+      "soluciones": [
+        "Operación de crédito propia con más de 1.000 clientes atendidos",
+        "Fondeo de cartera para empresas financieras del ecosistema",
+        "Evaluación con el mismo método que enseñamos"
+      ],
+      "cta": {
+        "texto": "Hablar con el equipo",
+        "perfil": "empresario"
+      },
+      "fuente": "Perfil del fundador (nov 2026): de crédito al consumo a financiar la cartera de otras financieras",
+      "validar": true,
+      "notaValidacion": "Revisar con el equipo legal cómo comunicar el fondeo a terceros (marco regulatorio de cada país) antes de publicar."
+    }
+  ],
+  "estados": {
+    "activa": "Operativa",
+    "evolucion": "Operativa · en evolución",
+    "desarrollo": "En desarrollo",
+    "vision": "Visión"
+  },
+  "tecnologia": {
+    "funciones": [
+      {
+        "nombre": "Administración de préstamos",
+        "estado": "activa"
+      },
+      {
+        "nombre": "Gestión de cartera y cuotas",
+        "estado": "activa"
+      },
+      {
+        "nombre": "Control de caja y cobranzas",
+        "estado": "activa"
+      },
+      {
+        "nombre": "Métricas financieras en tiempo real",
+        "estado": "activa"
+      },
+      {
+        "nombre": "Acceso web y móvil",
+        "estado": "activa"
+      },
+      {
+        "nombre": "Desarrollo a medida para financieras",
+        "estado": "activa"
+      },
+      {
+        "nombre": "Informes crediticios por API de buró",
+        "estado": "desarrollo"
+      },
+      {
+        "nombre": "Análisis de riesgo crediticio con IA",
+        "estado": "desarrollo"
+      },
+      {
+        "nombre": "Evaluación y aprobación de créditos",
+        "estado": "desarrollo"
+      },
+      {
+        "nombre": "Automatización de procesos y alertas",
+        "estado": "desarrollo"
+      },
+      {
+        "nombre": "IA conversacional para la operación",
+        "estado": "vision"
+      },
+      {
+        "nombre": "Integraciones financieras",
+        "estado": "vision"
+      }
+    ],
+    "evolucion": [
+      {
+        "titulo": "Software de gestión",
+        "texto": "La herramienta diaria del gestor: cartera, caja y cobranzas.",
+        "estado": "activa"
+      },
+      {
+        "titulo": "Inteligencia crediticia",
+        "texto": "Informes de buró, análisis con IA y alertas sobre la cartera.",
+        "estado": "desarrollo"
+      },
+      {
+        "titulo": "Infraestructura de crédito",
+        "texto": "Los datos de la red conectados con capital y con empresas financieras.",
+        "estado": "vision"
+      }
+    ],
+    "fuente": "Software de gestión (nov 2026), API de Equifax habilitada y SaaS de análisis crediticio (oct 2026)",
+    "validar": true,
+    "notaValidacion": "Revisar con Dirección de Tecnología el estado real de cada función. No hay capturas reales: el panel del sitio es una vista ilustrativa."
+  },
+  "paises": [
+    {
+      "id": "AR",
+      "nombre": "Argentina",
+      "nivel": "operativa",
+      "detalle": "Sede del holding. Operación financiera propia, equipo, Academy y servicio legal y contable. Concentra cerca del 80% de la comunidad.",
+      "fuente": "Business Bootcamp (nov 2026)",
+      "validar": false
+    },
+    {
+      "id": "CO",
+      "nombre": "Colombia",
+      "nivel": "comercial",
+      "detalle": "Lanzamiento comercial en noviembre de 2026, con representante legal y contable en Cali para constituir empresas y estructurar pagarés.",
+      "fuente": "Expansión Colombia (nov 2026)",
+      "validar": false
+    },
+    {
+      "id": "MX",
+      "nombre": "México",
+      "nivel": "comercial",
+      "detalle": "Clientes de la comunidad y equipo legal y contable aliado (diciembre de 2026) para constitución de sociedades, contratos y pagarés.",
+      "fuente": "Expansión México (dic 2026)",
+      "validar": false
+    }
+  ],
+  "nivelesPresencia": {
+    "operativa": "Presencia operativa",
+    "comercial": "Presencia comercial con aliados locales",
+    "desarrollo": "Expansión en desarrollo",
+    "futuro": "Mercado estratégico futuro"
+  },
+  "historia": [
+    {
+      "periodo": "Los inicios",
+      "titulo": "Autoformación y trabajo",
+      "texto": "José trabaja jornadas de doce horas en una planta petroquímica y se forma en sus tiempos libres, buscando el vehículo para emprender.",
+      "validar": false
+    },
+    {
+      "periodo": "Primera empresa",
+      "titulo": "Cash XXI",
+      "texto": "Un local de préstamos personales y financiación de electrodomésticos. Luego dos más, replicando la estructura hasta superar los 500 clientes.",
+      "validar": false
+    },
+    {
+      "periodo": "El método",
+      "titulo": "La validación",
+      "texto": "La operación se blinda con contratos, pagarés y cobranza extrajudicial. El método se prueba con un grupo de 30 personas: más del 80% vive hoy de su cartera.",
+      "validar": false
+    },
+    {
+      "periodo": "2021",
+      "titulo": "Se suma Alberto Rojas",
+      "texto": "Empieza como gestor poniendo a prueba la metodología y logra su independencia financiera con ella.",
+      "validar": false
+    },
+    {
+      "periodo": "2023",
+      "titulo": "Nace la sociedad +Activos",
+      "texto": "La operación se constituye como sociedad. Su financiera escala a más de 1.000 clientes.",
+      "validar": true,
+      "notaValidacion": "Confirmar año de constitución de la S.A. y el de la financiera."
+    },
+    {
+      "periodo": "2025",
+      "titulo": "El método se enseña",
+      "texto": "Academy se lanza a nivel nacional e internacional. Alrededor de la formación se integran la estructura legal, la tecnología y el capital.",
+      "validar": true,
+      "notaValidacion": "Año inferido del copy de julio 2026 ('hace un año dimos el salto'). Confirmar."
+    },
+    {
+      "periodo": "2026",
+      "titulo": "El holding regional",
+      "texto": "Primer encuentro presencial de la comunidad (junio, La Plata), lanzamiento en Colombia, equipo legal en México y estructura directiva propia.",
+      "validar": false
+    }
+  ],
+  "equipo": [
+    {
+      "nombre": "José Manuel Quiñones",
+      "cargo": "Fundador & CEO",
+      "bio": "Emprendedor autodidacta. Construyó su primera financiera desde cero y hoy lidera la visión, la estrategia y la asignación de capital del holding.",
+      "foto": "jose-quinones-retrato",
+      "linkedin": "",
+      "publicar": true
+    },
+    {
+      "nombre": "Alberto Rojas",
+      "cargo": "Cofundador & COO",
+      "bio": "Más de seis años en servicios financieros y dirección operativa. Llegó como gestor para poner a prueba el método y logró con él su independencia financiera: es prueba viva de que funciona. Hoy convierte la estrategia del holding en ejecución, al frente de los procesos, los equipos y la operación diaria de cada unidad de negocio.",
+      "foto": "alberto-rojas-retrato",
+      "linkedin": "",
+      "publicar": true
+    },
+    {
+      "nombre": "Nahuel Luna",
+      "cargo": "CMO",
+      "bio": "Más de siete años en negocios digitales y embudos de ventas. Especialista en lanzamientos, diseña cómo +Activos llega a cada empresario financiero: posicionamiento, adquisición de clientes, automatizaciones y la estructura comercial que convierte el interés en crecimiento sostenido. Lidera el marketing y el growth del ecosistema.",
+      "foto": "nahuel-luna-retrato",
+      "linkedin": "",
+      "publicar": true
+    },
+    {
+      "nombre": "Mailena Argüello",
+      "cargo": "Directora de Procesos y Sistemas",
+      "bio": "Documenta y convierte en sistemas los procesos del holding y coordina los proyectos transversales.",
+      "foto": "",
+      "linkedin": "",
+      "publicar": false,
+      "validar": true,
+      "notaValidacion": "Confirmar consentimiento para publicar nombre y cargo; pedir retrato profesional."
+    },
+    {
+      "nombre": "Jonathan Guidi",
+      "cargo": "CTO",
+      "bio": "Más de ocho años en tecnología. Lidera el desarrollo tecnológico del holding: el software de gestión que usan las financieras del ecosistema, los desarrollos a medida y la hoja de ruta hacia la inteligencia crediticia con IA. Convierte la experiencia operativa de +Activos en producto escalable.",
+      "foto": "jonathan-guidi-retrato",
+      "linkedin": "",
+      "publicar": true
+    }
+  ],
+  "comunidad": {
+    "eventos": [
+      {
+        "fecha": "Jun 2026",
+        "lugar": "La Plata",
+        "titulo": "Primer encuentro presencial",
+        "texto": "Cerca de 70 asistentes, cuatro ponencias y la primera ceremonia de certificación de empresas formalizadas."
+      },
+      {
+        "fecha": "Nov 2026",
+        "lugar": "Buenos Aires",
+        "titulo": "Encuentro de cierre de año",
+        "texto": "Rondas de negocios con mentores del ecosistema, la conferencia «El futuro del crédito en Argentina 2027–2029» y reconocimientos a quienes constituyeron su empresa."
+      }
+    ],
+    "programas": [
+      {
+        "titulo": "Business Bootcamp",
+        "texto": "Seis clases en vivo con el CEO y especialistas: mentalidad, blindaje legal y contable, procesos y digitalización, captación de clientes, liderazgo y apalancamiento.",
+        "mostrar": false
+      }
+    ],
+    "testimonios": [],
+    "testimoniosNota": "Vacío a propósito: solo se publican testimonios con autorización firmada. Formato: { nombre, empresa, ciudad, texto, foto, autorizado: true }.",
+    "fotos": [
+      {
+        "id": "encuentro-nov-2026",
+        "rol": "portada",
+        "archivo": "encuentro-nov-2026",
+        "ancho": 1600,
+        "alto": 806,
+        "alt": "Foto grupal de la comunidad de +Activos en el encuentro de cierre de año en Buenos Aires, con alumnos sosteniendo certificados de formalización",
+        "pie": "Encuentro de cierre de año de la comunidad · Buenos Aires, noviembre de 2026"
+      },
+      {
+        "id": "certificado-gayoso",
+        "rol": "impacto",
+        "archivo": "certificado-gayoso",
+        "ancho": 900,
+        "alto": 675,
+        "alt": "José Manuel Quiñones y Alberto Rojas entregan a Roberto Gayoso el certificado de formalización de Puente Financiero Capital SAS",
+        "pie": "Roberto Gayoso recibe el certificado de formalización de Puente Financiero Capital SAS",
+        "validar": true,
+        "notaValidacion": "Confirmar consentimiento de Roberto Gayoso para publicar su foto, su nombre y el de su empresa."
+      }
+    ]
+  },
+  "vision2030": [
+    {
+      "num": "01",
+      "titulo": "Profesionalización",
+      "texto": "Educación, formación y desarrollo empresarial de operadores financieros.",
+      "estado": "activa"
+    },
+    {
+      "num": "02",
+      "titulo": "Digitalización",
+      "texto": "Software de gestión, sistematización y automatización operativa.",
+      "estado": "activa"
+    },
+    {
+      "num": "03",
+      "titulo": "Inteligencia financiera",
+      "texto": "Inteligencia artificial, análisis crediticio, gestión de riesgo y automatización avanzada.",
+      "estado": "desarrollo"
+    },
+    {
+      "num": "04",
+      "titulo": "Infraestructura crediticia regional",
+      "texto": "Empresas financieras, tecnología, datos y capital conectados en un mismo ecosistema.",
+      "estado": "vision"
+    }
+  ],
+  "alianzas": {
+    "tesis": "El crédito alternativo no va a desaparecer: va a profesionalizarse. Quien acompañe esa transición con formación, estructura, tecnología y capital va a construir la infraestructura de un mercado que hoy los bancos no atienden.",
+    "perfiles": [
+      {
+        "titulo": "Inversores estratégicos",
+        "texto": "Capital con visión de largo plazo para escalar el ecosistema."
+      },
+      {
+        "titulo": "Empresas tecnológicas",
+        "texto": "Datos, buró, pagos e integraciones para la operación crediticia."
+      },
+      {
+        "titulo": "Entidades financieras",
+        "texto": "Fondeo y productos para empresas financieras formalizadas."
+      },
+      {
+        "titulo": "Firmas legales y contables",
+        "texto": "Socios locales para llevar el modelo a nuevos países."
+      },
+      {
+        "titulo": "Socios comerciales e instituciones",
+        "texto": "Canales, educación financiera e inclusión."
+      }
+    ],
+    "aviso": "Este sitio no constituye una oferta pública de inversión ni de valores. Las conversaciones con inversores son privadas y sujetas a la normativa aplicable."
+  },
+  "perfilesContacto": [
+    {
+      "id": "servicios",
+      "texto": "Quiero conocer los servicios"
+    },
+    {
+      "id": "empresario",
+      "texto": "Soy empresario financiero"
+    },
+    {
+      "id": "alianza",
+      "texto": "Quiero desarrollar una alianza estratégica"
+    },
+    {
+      "id": "inversion",
+      "texto": "Estoy interesado en oportunidades de inversión"
+    },
+    {
+      "id": "prensa",
+      "texto": "Prensa y comunicación"
+    },
+    {
+      "id": "otro",
+      "texto": "Otras consultas"
+    }
+  ],
+  "recorridos": [
+    {
+      "id": "iniciar",
+      "titulo": "Quiero iniciarme en el negocio financiero",
+      "texto": "Formación desde cero con método y acompañamiento.",
+      "destino": "Academy",
+      "perfil": "servicios"
+    },
+    {
+      "id": "escalar",
+      "titulo": "Ya presto y quiero profesionalizarme",
+      "texto": "Estructura legal, sistemas y un plan para escalar.",
+      "destino": "Ecosistema completo",
+      "perfil": "empresario"
+    },
+    {
+      "id": "alianza",
+      "titulo": "Represento a una empresa o institución",
+      "texto": "Alianzas para llevar el modelo más lejos.",
+      "destino": "Alianzas",
+      "perfil": "alianza"
+    },
+    {
+      "id": "inversion",
+      "titulo": "Soy inversor",
+      "texto": "Conversaciones privadas sobre la tesis y la visión.",
+      "destino": "Inversores",
+      "perfil": "inversion"
+    }
+  ],
+  "legal": {
+    "razonSocial": "",
+    "cuit": "",
+    "domicilio": "",
+    "validar": true,
+    "notaValidacion": "Completar razón social, CUIT y domicilio legal para el aviso legal y la política de privacidad."
+  }
+}

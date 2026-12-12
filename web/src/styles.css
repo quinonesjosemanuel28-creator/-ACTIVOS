@@ -644,3 +644,19 @@ button { font: inherit; color: inherit; }
 .motion .panel-progress-fill { transform: scaleX(0); transition: transform 1s var(--ease) .3s; }
 .motion .panel-wrap.is-in .panel-progress-fill { transform: scaleX(.78); }
 .hero-fallback, .hero-units { transition: opacity .8s ease, transform .8s var(--ease); }
+
+/* Comunidad: foto de portada del encuentro y foto de impacto */
+.community-photo { margin-bottom: var(--s-6); }
+.community-photo img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 40%; border-radius: var(--radius); }
+.community-photo figcaption, .impact figcaption { margin-top: 10px; font-size: 13px; color: var(--ink-3); }
+.impact.has-photo { padding: 0; overflow: hidden; }
+.impact-photo img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
+.impact.has-photo .impact-body { padding: 24px 26px 26px; }
+.impact.has-photo figcaption { color: var(--ink-light-2); }
+@media (min-width: 640px) {
+  .community-photo img { aspect-ratio: 2 / 1; }
+}
+@media (min-width: 900px) {
+  .community-photo img { aspect-ratio: 1600 / 806; }
+  .events { grid-template-columns: 1fr; align-content: start; }
+}
