@@ -3,368 +3,445 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-  <!-- ============================================================
-       DOMINIO: el sitio vive en plusactivosholding.com.
-       Si cambia, reemplazar TODAS las apariciones acá, en
-       robots.txt y en sitemap.xml. Ver README.
-       ============================================================ -->
-  <title>+Activos Holding — Profesionalizamos el dinero en Latinoamérica</title>
-  <meta name="description" content="Holding financiero del mercado alternativo latinoamericano: formación, capital, estructura legal y tecnología integrados en un solo ecosistema." />
+  <!-- Título, descripción, Open Graph y JSON-LD se generan desde src/data/empresa.json -->
+  <title>+Activos Holding — Construimos el futuro del crédito en Latinoamérica</title>
+  <meta name="description" content="Holding que integra formación, estructura legal y contable, tecnología y capital para profesionalizar el mercado crediticio alternativo de Latinoamérica." />
   <link rel="canonical" href="https://plusactivosholding.com/" />
-
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="es_AR" />
   <meta property="og:site_name" content="+Activos Holding" />
-  <meta property="og:title" content="+Activos Holding — Profesionalizamos el dinero en Latinoamérica" />
-  <meta property="og:description" content="Formación, capital, estructura legal y tecnología para el mercado financiero alternativo — integrados en un solo ecosistema." />
+  <meta property="og:title" content="+Activos Holding — Construimos el futuro del crédito en Latinoamérica" />
+  <meta property="og:description" content="Holding que integra formación, estructura legal y contable, tecnología y capital para profesionalizar el mercado crediticio alternativo de Latinoamérica." />
   <meta property="og:url" content="https://plusactivosholding.com/" />
   <meta property="og:image" content="https://plusactivosholding.com/og-image.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="+Activos Holding — Profesionalizamos el dinero en Latinoamérica" />
-  <meta name="twitter:description" content="Formación, capital, estructura legal y tecnología para el mercado financiero alternativo — integrados en un solo ecosistema." />
+  <meta name="twitter:title" content="+Activos Holding — Construimos el futuro del crédito en Latinoamérica" />
+  <meta name="twitter:description" content="Holding que integra formación, estructura legal y contable, tecnología y capital para profesionalizar el mercado crediticio alternativo de Latinoamérica." />
   <meta name="twitter:image" content="https://plusactivosholding.com/og-image.png" />
-
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"+Activos Holding","alternateName":["Más Activos Holding","Activos Holding"],"url":"https://plusactivosholding.com/","logo":"https://plusactivosholding.com/logo.svg","slogan":"Creando libertad.","description":"Holding que integra formación, estructura legal y contable, tecnología y capital para profesionalizar el mercado crediticio alternativo de Latinoamérica.","email":"holdingmasactivos@xn--estherxfusin-bib.com","founder":{"@type":"Person","name":"José Manuel Quiñones","jobTitle":"Fundador & CEO"},"areaServed":[{"@type":"Country","name":"Argentina"},{"@type":"Country","name":"Colombia"},{"@type":"Country","name":"México"}],"subOrganization":[{"@type":"Organization","name":"+Activos Academy"},{"@type":"Organization","name":"+Activos Legal & Contable"},{"@type":"Organization","name":"A+ Tecnología"},{"@type":"Organization","name":"+Activos Financiera"}]}</script>
+  <script>window.__ACTIVOS__={"ga4":"","endpoint":"/api/contacto.php"};</script>
   <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
   <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
   <meta name="theme-color" content="#0A1F44" />
-
-  <!-- Satoshi variable self-hosted: un solo archivo cubre 300–900. -->
   <link rel="preload" href="./fonts/Satoshi-Variable.woff2" as="font" type="font/woff2" crossorigin />
-
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "+Activos Holding",
-    "alternateName": "Activos Holding",
-    "url": "https://plusactivosholding.com/",
-    "logo": "https://plusactivosholding.com/logo.svg",
-    "description": "Holding financiero del mercado alternativo latinoamericano: formación, capital, estructura legal y tecnología integrados en un solo ecosistema.",
-    "email": "contacto@masactivosholding.com",
-    "founder": [
-      { "@type": "Person", "name": "José Manuel Quiñones", "jobTitle": "Fundador & CEO" },
-      { "@type": "Person", "name": "Alberto Rojas", "jobTitle": "Cofundador & COO" }
-    ],
-    "areaServed": "Latinoamérica",
-    "department": [
-      { "@type": "Organization", "name": "Activos Academy" },
-      { "@type": "Organization", "name": "Activos Financiera" },
-      { "@type": "Organization", "name": "Activos Legal & Contable" },
-      { "@type": "Organization", "name": "Activos Software" }
-    ]
-  }
-  </script>
-
-  <script type="module" crossorigin src="./assets/main-9iHCJP1D.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/main-Zxo1iGeO.css">
+  <script type="module" crossorigin src="./assets/main-Dn0PLy0o.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/styles-upa996CY.js">
+  <link rel="stylesheet" crossorigin href="./assets/styles-C4FsxqC9.css">
 </head>
 <body>
-  <a class="skip-link" href="#hero">Saltar al contenido</a>
-
-  <!-- ================= NAVEGACIÓN (un solo menú en el DOM) ================= -->
+  <a class="skip-link" href="#main">Saltar al contenido</a>
   <header class="site-header" id="site-header">
     <nav class="nav container" aria-label="Navegación principal">
-      <a class="nav-brand" href="#hero" aria-label="+Activos Holding — inicio">
-        <svg class="nav-iso" width="30" height="30" viewBox="0 0 48 48" fill="none" aria-hidden="true">
-          <defs>
-            <linearGradient id="nav-gold" x1="10" y1="4" x2="38" y2="46" gradientUnits="userSpaceOnUse">
-              <stop stop-color="#C9A961"/><stop offset="1" stop-color="#B8902F"/>
-            </linearGradient>
-          </defs>
-          <rect width="48" height="48" rx="12" fill="url(#nav-gold)"/>
-          <rect x="21" y="12" width="6" height="24" rx="1.5" fill="#0A1F44"/>
-          <rect x="12" y="21" width="24" height="6" rx="1.5" fill="#0A1F44"/>
-        </svg>
-        <span class="nav-word">Activos</span>
-      </a>
-
+      <a class="nav-brand" href="#inicio" aria-label="+Activos Holding — inicio"><svg width="30" height="30" viewBox="0 0 48 48" fill="none" aria-hidden="true" focusable="false"><defs><linearGradient id="iso-g1" x1="10" y1="4" x2="38" y2="46" gradientUnits="userSpaceOnUse"><stop stop-color="#C9A961"/><stop offset="1" stop-color="#B8902F"/></linearGradient></defs><rect width="48" height="48" rx="12" fill="url(#iso-g1)"/><rect x="21" y="12" width="6" height="24" rx="1.5" fill="#0A1F44"/><rect x="12" y="21" width="24" height="6" rx="1.5" fill="#0A1F44"/></svg><span class="nav-word">Activos <span class="nav-word-sub">Holding</span></span></a>
       <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Abrir menú">
-        <span class="nav-toggle-bar" aria-hidden="true"></span>
-        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span><span class="nav-toggle-bar" aria-hidden="true"></span>
       </button>
-
       <ul class="nav-menu" id="nav-menu">
-        <li><a href="#ecosistema">Ecosistema</a></li>
-        <li><a href="#academy">Academy</a></li>
-        <li><a href="#financiera">Financiera</a></li>
-        <li><a href="#legal">Legal &amp; Contable</a></li>
-        <li><a href="#software">Software</a></li>
-        <li><a href="#quienes-somos">Quiénes somos</a></li>
-        <li><a href="#contacto">Contacto</a></li>
+        <li><a href="#ecosistema">Ecosistema</a></li><li><a href="#tecnologia">Tecnología</a></li><li><a href="#presencia">Presencia</a></li><li><a href="#nosotros">Nosotros</a></li><li><a href="#vision">Visión 2030</a></li><li><a href="#alianzas">Alianzas e inversores</a></li>
+        <li class="nav-cta-item"><a class="btn btn-gold btn-sm nav-cta" href="#contacto" data-track="nav_contacto">Contacto</a></li>
       </ul>
     </nav>
   </header>
-
   <main id="main">
-    <!-- ================= 1 · HERO ================= -->
-    <section class="hero" id="hero" aria-label="Presentación">
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
       <div class="container hero-grid">
         <div class="hero-copy">
-          <p class="eyebrow eyebrow-light" data-hero="eyebrow">Holding financiero · Latinoamérica</p>
-          <h1 class="hero-title" data-hero="title">
-            <span class="line">Profesionalizamos el</span>
-            <span class="line">dinero en <em>Latinoamérica.</em></span>
+          <p class="eyebrow eyebrow-light" data-hero="eyebrow">Holding financiero y tecnológico · Latinoamérica</p>
+          <h1 class="hero-title" id="hero-title" data-hero="title">
+            <span class="line">Construimos el futuro</span>
+            <span class="line">del crédito en <em>Latinoamérica.</em></span>
           </h1>
-          <p class="hero-sub" data-hero="sub">
-            Formación, capital, estructura legal y tecnología para el mercado financiero
-            alternativo — integrados en un solo ecosistema.
-          </p>
+          <p class="hero-sub" data-hero="sub">Integramos educación, tecnología, capital y estructura empresarial para que el mercado crediticio alternativo se convierta en una industria profesional, sostenible y escalable.</p>
           <div class="hero-ctas" data-hero="ctas">
-            <a class="btn btn-light" href="#ecosistema">Conocer el ecosistema</a>
-            <a class="btn btn-outline" href="#contacto">Contacto institucional</a>
+            <a class="btn btn-light" href="#ecosistema" data-track="hero_ecosistema">Conoce nuestro ecosistema</a>
+            <a class="btn btn-outline" href="#alianzas" data-track="hero_alianzas">Alianzas estratégicas</a>
           </div>
-          <ul class="hero-stats" data-hero="stats">
-            <li><strong>+3 años</strong> validando el método</li>
-            <li><strong>+200</strong> gestores en formación</li>
-            <li><strong>Presencia internacional</strong> en LATAM</li>
-          </ul>
+          <p class="hero-slogan" data-hero="stats">Creando libertad.</p>
         </div>
-
-        <!-- Escena 3D (se monta diferida) con fallback estático del isotipo -->
         <div class="hero-visual" id="hero-visual" aria-hidden="true">
-          <svg class="hero-fallback" id="hero-fallback" viewBox="0 0 240 240" fill="none" role="img" aria-hidden="true">
-            <defs>
-              <linearGradient id="hero-gold" x1="50" y1="20" x2="190" y2="230" gradientUnits="userSpaceOnUse">
-                <stop stop-color="#C9A961"/><stop offset="1" stop-color="#B8902F"/>
-              </linearGradient>
-            </defs>
+          <svg class="hero-fallback" viewBox="0 0 240 240" fill="none" aria-hidden="true" focusable="false">
+            <defs><linearGradient id="hero-gold" x1="50" y1="20" x2="190" y2="230" gradientUnits="userSpaceOnUse"><stop stop-color="#C9A961"/><stop offset="1" stop-color="#B8902F"/></linearGradient></defs>
             <rect x="30" y="30" width="180" height="180" rx="44" fill="url(#hero-gold)" opacity="0.16"/>
             <rect x="52" y="52" width="136" height="136" rx="34" fill="url(#hero-gold)"/>
             <rect x="110" y="82" width="20" height="76" rx="5" fill="#0A1F44"/>
             <rect x="82" y="110" width="76" height="20" rx="5" fill="#0A1F44"/>
           </svg>
+          <ul class="hero-units">
+            <li class="hero-unit hero-unit-0" style="--c:#B8902F">Academy</li><li class="hero-unit hero-unit-1" style="--c:#24503C">Legal &amp; Contable</li><li class="hero-unit hero-unit-2" style="--c:#2BB89C">Tecnología</li><li class="hero-unit hero-unit-3" style="--c:#3F65A6">Financiera</li>
+          </ul>
         </div>
       </div>
     </section>
-
-    <!-- ================= 2 · EL MERCADO ================= -->
-    <section class="section section-warm" id="mercado" aria-label="El mercado que atendemos">
-      <div class="container narrow">
-        <p class="eyebrow" data-reveal>El punto de partida</p>
-        <h2 class="title-xl" data-reveal>Un mercado enorme que el sistema tradicional no atiende.</h2>
-        <div class="prose" data-reveal-group>
-          <p>
-            En Latinoamérica, millones de personas quedan fuera del crédito bancario. Esa demanda
-            no desaparece: la absorbe un mercado financiero alternativo donde miles de prestamistas
-            operan todos los días — con capital propio, con clientes reales, pero sin estructura
-            legal, sin sistemas y sin método.
-          </p>
-          <p>
-            El resultado es una actividad rentable que vive en la informalidad: sin contratos que
-            la respalden, sin contabilidad que la ordene y sin tecnología que la haga escalar.
-          </p>
-        </div>
-        <div class="statement" data-statement>
-          <span class="statement-line" aria-hidden="true"></span>
-          <p class="statement-text">Llevamos orden, método y respaldo adonde no llegan el banco ni la fintech.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= 3 · EL MODELO / ECOSISTEMA ================= -->
-    <section class="section section-warm section-model" id="ecosistema" aria-label="El modelo">
+    <section class="section section-cifras" id="cifras" aria-labelledby="cifras-title">
       <div class="container">
-        <p class="eyebrow" data-reveal>El ecosistema</p>
-        <h2 class="title-xl" data-reveal>Un solo cliente, un camino completo.</h2>
-        <p class="lead narrow-p" data-reveal>
-          +Activos no es una suma de servicios: es un recorrido. El prestamista informal entra por
-          la formación, se formaliza, opera con tecnología propia y accede a capital. Cada etapa
-          fortalece a la siguiente — y todas conviven bajo una misma casa.
-        </p>
+        <div class="section-head section-head-wide">
+          <p class="eyebrow" data-reveal>Nuestro impacto en cifras</p>
+          <h2 class="title-xl" id="cifras-title" data-reveal>Resultados, no promesas.</h2>
+          <p class="lead" data-reveal>Cada unidad del holding tiene un resultado medible. Esto es lo que el ecosistema ya construyó, etapa por etapa.</p>
+        </div>
+        <ol class="results" data-reveal-group>
+          <li class="result" style="--c:#B8902F;--c-ink:#8A6A1C">
+            <p class="result-unit"><span class="result-step">01</span>Academy · Formación</p>
+            <p class="result-value"><span class="metric-prefix">+</span><span class="metric-num" data-count-to="350">350</span></p>
+            <p class="result-label">prestamistas profesionalizados</p>
+            <p class="result-detail">Formados con el método de +Activos, que nació de operar carteras reales.</p>
+          </li><li class="result" style="--c:#24503C;--c-ink:#24503C">
+            <p class="result-unit"><span class="result-step">02</span>Legal &amp; Contable · Estructura</p>
+            <p class="result-value"><span class="metric-prefix">+</span><span class="metric-num" data-count-to="50">50</span></p>
+            <p class="result-label">empresas financieras constituidas</p>
+            <p class="result-detail">Sociedades constituidas a través del holding, con contratos, pagarés y contabilidad en regla.</p>
+          </li><li class="result" style="--c:#2BB89C;--c-ink:#17705D">
+            <p class="result-unit"><span class="result-step">03</span>Tecnología · Sistemas</p>
+            <p class="result-value"><span class="metric-word">SaaS</span></p>
+            <p class="result-label">propio, en expansión internacional</p>
+            <p class="result-detail">La plataforma de gestión de cartera que usan las financieras del ecosistema, hoy en expansión fuera de Argentina.</p>
+          </li><li class="result" style="--c:#3F65A6;--c-ink:#3A5E9C">
+            <p class="result-unit"><span class="result-step">04</span>Financiera · Capital</p>
+            <p class="result-value"><span class="metric-prefix">+</span><span class="metric-num" data-count-to="15">15</span></p>
+            <p class="result-label">empresas financieras fondeadas</p>
+            <p class="result-detail">Financieras del ecosistema que accedieron a capital para hacer crecer su cartera.</p>
+          </li>
+        </ol>
+        <dl class="results-secondary" data-reveal>
+          <div><dt>operando crédito alternativo</dt><dd><span class="metric-prefix">+</span><span class="metric-num" data-count-to="8">8</span><span class="metric-suffix"> años</span></dd></div><div><dt>clientes atendidos por la operación propia</dt><dd><span class="metric-prefix">+</span><span class="metric-num" data-count-to="1000">1.000</span></dd></div><div><dt>países: Argentina, Colombia y México</dt><dd><span class="metric-prefix"></span><span class="metric-num" data-count-to="3">3</span></dd></div>
+        </dl>
+        <p class="metrics-note">Datos internos de +Activos Holding, actualizados a diciembre de 2026.</p>
+      </div>
+    </section>
+    <section class="section section-tight section-paths" aria-labelledby="paths-title">
+      <div class="container">
+        <h2 class="paths-title" id="paths-title" data-reveal>¿Por dónde empezar?</h2>
+        <ul class="paths" data-reveal-group>
+          <li><a class="path" href="#contacto" data-perfil="servicios" data-track="recorrido_iniciar">
+              <span class="path-dest">Academy</span>
+              <span class="path-title">Quiero iniciarme en el negocio financiero</span>
+              <span class="path-text">Formación desde cero con método y acompañamiento.</span>
+              <span class="path-arrow" aria-hidden="true">→</span>
+            </a></li><li><a class="path" href="#contacto" data-perfil="empresario" data-track="recorrido_escalar">
+              <span class="path-dest">Ecosistema completo</span>
+              <span class="path-title">Ya presto y quiero profesionalizarme</span>
+              <span class="path-text">Estructura legal, sistemas y un plan para escalar.</span>
+              <span class="path-arrow" aria-hidden="true">→</span>
+            </a></li><li><a class="path" href="#contacto" data-perfil="alianza" data-track="recorrido_alianza">
+              <span class="path-dest">Alianzas</span>
+              <span class="path-title">Represento a una empresa o institución</span>
+              <span class="path-text">Alianzas para llevar el modelo más lejos.</span>
+              <span class="path-arrow" aria-hidden="true">→</span>
+            </a></li><li><a class="path" href="#contacto" data-perfil="inversion" data-track="recorrido_inversion">
+              <span class="path-dest">Inversores</span>
+              <span class="path-title">Soy inversor</span>
+              <span class="path-text">Conversaciones privadas sobre la tesis y la visión.</span>
+              <span class="path-arrow" aria-hidden="true">→</span>
+            </a></li>
+        </ul>
+      </div>
+    </section>
+    <section class="section section-warm" id="problema" aria-labelledby="problema-title">
+      <div class="container split">
+        <div class="split-aside">
+          <p class="eyebrow" data-reveal>El problema que estamos resolviendo</p>
+          <h2 class="title-xl" id="problema-title" data-reveal>Un mercado enorme que opera sin estructura.</h2>
+          <p class="lead" data-reveal>La demanda de crédito que el sistema tradicional no atiende la absorben miles de prestamistas que operan con capital propio y clientes reales, pero sin método, sin sistemas y sin respaldo legal.</p>
+          <div class="facts">
+            <figure class="fact" data-reveal>
+              <p class="fact-num">3 de cada 10</p>
+              <p class="fact-text">adultos de América Latina y el Caribe todavía no tienen una cuenta financiera.</p>
+              <figcaption>Fuente: <a href="https://www.worldbank.org/en/news/press-release/2025/07/16/mobile-phone-technology-powers-saving-surge-in-developing-economies" target="_blank" rel="noopener">Banco Mundial, Global Findex 2025 (comunicado del 16/07/2025: cerca del 70% de los adultos de la región tiene una cuenta).</a></figcaption>
+            </figure><figure class="fact" data-reveal>
+              <p class="fact-num">Mitad y mitad</p>
+              <p class="fact-text">En las economías de ingreso bajo y medio, casi tantos deudores se financian solo de manera informal como con fuentes formales.</p>
+              <figcaption>Fuente: <a href="https://www.worldbank.org/en/publication/globalfindex" target="_blank" rel="noopener">Banco Mundial, Global Findex 2025, figura 3.2.1.</a></figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="split-main">
+          <ol class="problems" data-reveal-group>
+            <li class="problem">
+              <span class="problem-num">01</span>
+              <div>
+                <h3>Informalidad</h3>
+                <p>Préstamos de palabra, sin contratos ni pagarés que respalden el capital.</p>
+                <p class="problem-answer" style="--c:#24503C"><span class="dot" aria-hidden="true"></span>Lo resuelve <a href="#unidad-legal" data-tab-link="legal">Legal &amp; Contable</a></p>
+              </div>
+            </li><li class="problem">
+              <span class="problem-num">02</span>
+              <div>
+                <h3>Falta de profesionalización</h3>
+                <p>Se presta por intuición: sin análisis de crédito ni protocolos de cobranza.</p>
+                <p class="problem-answer" style="--c:#B8902F"><span class="dot" aria-hidden="true"></span>Lo resuelve <a href="#unidad-academy" data-tab-link="academy">Academy</a></p>
+              </div>
+            </li><li class="problem">
+              <span class="problem-num">03</span>
+              <div>
+                <h3>Sin procesos ni sistemas</h3>
+                <p>Cuadernos y planillas que no escalan ni muestran la salud real de la cartera.</p>
+                <p class="problem-answer" style="--c:#2BB89C"><span class="dot" aria-hidden="true"></span>Lo resuelve <a href="#unidad-tecnologia" data-tab-link="tecnologia">Tecnología</a></p>
+              </div>
+            </li><li class="problem">
+              <span class="problem-num">04</span>
+              <div>
+                <h3>Riesgo mal gestionado</h3>
+                <p>Mora detectada tarde, concentración de cartera y decisiones sin datos.</p>
+                <p class="problem-answer" style="--c:#2BB89C"><span class="dot" aria-hidden="true"></span>Lo resuelve <a href="#unidad-tecnologia" data-tab-link="tecnologia">Tecnología</a></p>
+              </div>
+            </li><li class="problem">
+              <span class="problem-num">05</span>
+              <div>
+                <h3>Sin estructura empresarial</h3>
+                <p>Sin sociedad, sin contabilidad y sin cumplimiento fiscal: un techo para crecer.</p>
+                <p class="problem-answer" style="--c:#24503C"><span class="dot" aria-hidden="true"></span>Lo resuelve <a href="#unidad-legal" data-tab-link="legal">Legal &amp; Contable</a></p>
+              </div>
+            </li><li class="problem">
+              <span class="problem-num">06</span>
+              <div>
+                <h3>Acceso a capital</h3>
+                <p>Los bancos ven a la financiera chica como competencia y le restringen servicios.</p>
+                <p class="problem-answer" style="--c:#3F65A6"><span class="dot" aria-hidden="true"></span>Lo resuelve <a href="#unidad-financiera" data-tab-link="financiera">Financiera</a></p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+    <section class="section section-warm section-eco" id="ecosistema" aria-labelledby="eco-title">
+      <div class="container">
+        <div class="section-head section-head-wide">
+          <p class="eyebrow" data-reveal>Nuestro ecosistema empresarial</p>
+          <h2 class="title-xl" id="eco-title" data-reveal>Cuatro unidades. Un solo recorrido.</h2>
+          <p class="lead" data-reveal>No somos una suma de servicios. Cada unidad resuelve una etapa del crecimiento de un empresario financiero y prepara la siguiente: de la primera cartera a una empresa con estructura, sistemas y acceso a capital.</p>
+        </div>
 
-        <!-- El recorrido: 4 pasos conectados por una línea que se dibuja -->
-        <ol class="journey" id="journey">
+        <ol class="journey" id="journey" aria-label="Recorrido del empresario financiero">
           <span class="journey-line" aria-hidden="true"><span class="journey-line-fill" id="journey-line-fill"></span></span>
-          <li class="journey-step" data-journey>
+          <li class="journey-step" data-journey style="--c:#B8902F">
             <span class="journey-num">1</span>
-            <h3>Se forma</h3>
-            <p>Aprende a prestar con método: análisis, cobranza y control de capital.</p>
-          </li>
-          <li class="journey-step" data-journey>
+            <p class="journey-verb">Se forma</p>
+            <p class="journey-unit">Academy · Formación</p>
+          </li><li class="journey-step" data-journey style="--c:#24503C">
             <span class="journey-num">2</span>
-            <h3>Se formaliza</h3>
-            <p>Constituye su empresa: SAS, contratos de mutuo, contabilidad.</p>
-          </li>
-          <li class="journey-step" data-journey>
+            <p class="journey-verb">Se formaliza</p>
+            <p class="journey-unit">Legal &amp; Contable · Estructura</p>
+          </li><li class="journey-step" data-journey style="--c:#2BB89C">
             <span class="journey-num">3</span>
-            <h3>Se profesionaliza</h3>
-            <p>Gestiona su cartera con software propio del ecosistema.</p>
-          </li>
-          <li class="journey-step" data-journey>
+            <p class="journey-verb">Se digitaliza</p>
+            <p class="journey-unit">Tecnología · Sistemas</p>
+          </li><li class="journey-step" data-journey style="--c:#3F65A6">
             <span class="journey-num">4</span>
-            <h3>Escala</h3>
-            <p>Accede a capital y respaldo para crecer con criterio.</p>
+            <p class="journey-verb">Accede a capital y escala</p>
+            <p class="journey-unit">Financiera · Capital</p>
           </li>
         </ol>
 
-        <!-- Unidades (orden del copy: Academy · Legal · Software · Financiera) -->
-        <div class="units">
-          <article class="unit unit-academy" id="academy" data-unit>
-            <span class="unit-bar" aria-hidden="true"></span>
-            <div class="unit-head">
-              <h3>Academy</h3>
+        <div class="units" data-tabs>
+          <div class="units-tabs" role="tablist" aria-label="Unidades de negocio" hidden>
+            <button class="units-tab" role="tab" id="tab-academy" aria-controls="unidad-academy" aria-selected="true" tabindex="0" style="--c:#B8902F">
+              <span class="units-tab-bar" aria-hidden="true"></span>Academy<span class="units-tab-role">Formación</span>
+            </button><button class="units-tab" role="tab" id="tab-legal" aria-controls="unidad-legal" aria-selected="false" tabindex="-1" style="--c:#24503C">
+              <span class="units-tab-bar" aria-hidden="true"></span>Legal &amp; Contable<span class="units-tab-role">Estructura</span>
+            </button><button class="units-tab" role="tab" id="tab-tecnologia" aria-controls="unidad-tecnologia" aria-selected="false" tabindex="-1" style="--c:#2BB89C">
+              <span class="units-tab-bar" aria-hidden="true"></span>Tecnología<span class="units-tab-role">Sistemas</span>
+            </button><button class="units-tab" role="tab" id="tab-financiera" aria-controls="unidad-financiera" aria-selected="false" tabindex="-1" style="--c:#3F65A6">
+              <span class="units-tab-bar" aria-hidden="true"></span>Financiera<span class="units-tab-role">Capital</span>
+            </button>
+          </div>
+          <div class="unit" id="unidad-academy" role="tabpanel" aria-labelledby="tab-academy" style="--c:#B8902F;--c-ink:#8A6A1C" data-unit="academy">
+            <header class="unit-head">
+              <span class="unit-bar" aria-hidden="true"></span>
               <p class="unit-role">Formación</p>
+              <h3>+Activos Academy</h3>
+              <span class="badge badge-activa">Operativa</span>
+            </header>
+            <div class="unit-body">
+              <p class="unit-value">La puerta de entrada al ecosistema: formación con el método que nació de operar carteras reales.</p>
+              <dl class="unit-facts">
+                <div><dt>El problema</dt><dd>El prestamista aprende a prueba y error, con capital propio en juego.</dd></div>
+                <div><dt>Para quién</dt><dd>Personas que quieren iniciarse en el negocio financiero y prestamistas que ya operan y buscan escalar.</dd></div>
+              </dl>
+              <div class="unit-solutions">
+                <p class="unit-solutions-title">Soluciones</p>
+                <ul><li>Programas por etapa: desde la primera cartera hasta la financiera en escala</li><li>Planificación estratégica de 90 días con seguimiento</li><li>Bootcamp con clases en vivo: legal, contable, procesos, comercial y liderazgo</li><li>Comunidad y encuentros presenciales</li></ul>
+              </div>
+              <div class="unit-cta"><a class="btn btn-navy" href="#contacto" data-perfil="servicios" data-track="unidad_academy">Conocer los programas</a></div>
             </div>
-            <p class="unit-body">
-              La puerta de entrada al ecosistema. Programas de formación para transformar
-              prestamistas informales en gestores financieros profesionales: análisis crediticio,
-              protocolos de cobranza y control de capital. Más de 200 personas se están
-              profesionalizando hoy en nuestros programas.
-            </p>
-          </article>
-
-          <article class="unit unit-legal" id="legal" data-unit>
-            <span class="unit-bar" aria-hidden="true"></span>
-            <div class="unit-head">
-              <h3>Legal &amp; Contable</h3>
+          </div><div class="unit" id="unidad-legal" role="tabpanel" aria-labelledby="tab-legal" style="--c:#24503C;--c-ink:#24503C" data-unit="legal">
+            <header class="unit-head">
+              <span class="unit-bar" aria-hidden="true"></span>
               <p class="unit-role">Estructura</p>
-            </div>
-            <p class="unit-body">
-              La actividad se vuelve empresa. Constitución de sociedades, contratos de mutuo,
-              contabilidad y cumplimiento fiscal para que cada operación tenga respaldo legal.
-              Decenas de empresas financieras constituidas desde el ecosistema.
-            </p>
-          </article>
-
-          <article class="unit unit-software unit-wide" id="software" data-unit>
-            <span class="unit-bar" aria-hidden="true"></span>
-            <div class="unit-cols">
-              <div>
-                <div class="unit-head">
-                  <h3>Software</h3>
-                  <p class="unit-role">Tecnología</p>
-                </div>
-                <p class="unit-body">
-                  Plataforma propia de gestión de cartera: caja, recaudo, cuotas y préstamos en
-                  tiempo real, desde la web o el celular. La herramienta con la que el gestor
-                  profesionalizado opera todos los días.
-                </p>
+              <h3>+Activos Legal &amp; Contable</h3>
+              <span class="badge badge-activa">Operativa</span>
+            </header>
+            <div class="unit-body">
+              <p class="unit-value">La actividad se convierte en empresa: cada operación con respaldo legal y contable.</p>
+              <dl class="unit-facts">
+                <div><dt>El problema</dt><dd>Operar sin sociedad, sin contratos y sin contabilidad expone el capital y limita el crecimiento.</dd></div>
+                <div><dt>Para quién</dt><dd>Empresarios financieros que necesitan constituir su sociedad, blindar su operación y ordenar su contabilidad.</dd></div>
+              </dl>
+              <div class="unit-solutions">
+                <p class="unit-solutions-title">Soluciones</p>
+                <ul><li>Constitución de sociedades y registro de marca</li><li>Contratos de mutuo, pagarés y modelos prendarios</li><li>Contabilidad y cumplimiento fiscal mensual</li><li>Cobranzas extrajudiciales</li><li>Equipos aliados en Colombia y México</li></ul>
               </div>
-
-              <!-- Panel mockup en modo oscuro (carbón/teal) -->
-              <div class="panel" id="software-panel" role="img" aria-label="Vista del panel Resumen de Caja del software de gestión">
-                <div class="panel-top">
-                  <span class="panel-dot" aria-hidden="true"></span>
-                  <span class="panel-brand">Activos <b>Software</b></span>
-                  <span class="panel-title">Resumen de Caja</span>
-                </div>
-                <div class="panel-grid">
-                  <div class="panel-stat panel-stat-hero">
-                    <span class="panel-label">Caja actual</span>
-                    <span class="panel-value">$ <b data-count-to="1240000" data-count-format="miles">0</b></span>
-                    <span class="panel-note up">▲ 8,2% vs. ayer</span>
-                  </div>
-                  <div class="panel-stat">
-                    <span class="panel-label">Recaudo del día</span>
-                    <span class="panel-value">$ <b data-count-to="312000" data-count-format="miles">0</b></span>
-                  </div>
-                  <div class="panel-stat">
-                    <span class="panel-label">Prestado</span>
-                    <span class="panel-value">$ <b data-count-to="860000" data-count-format="miles">0</b></span>
-                  </div>
-                  <div class="panel-stat">
-                    <span class="panel-label">Mora</span>
-                    <span class="panel-value">$ <b data-count-to="54000" data-count-format="miles">0</b></span>
-                  </div>
-                </div>
-                <div class="panel-progress">
-                  <div class="panel-progress-head">
-                    <span>Recaudo de hoy</span><span class="teal">78%</span>
-                  </div>
-                  <div class="panel-progress-track"><span class="panel-progress-fill" id="panel-progress-fill"></span></div>
-                </div>
-              </div>
+              <div class="unit-cta"><a class="btn btn-navy" href="#contacto" data-perfil="empresario" data-track="unidad_legal">Formalizar mi empresa</a></div>
             </div>
-          </article>
-
-          <article class="unit unit-financiera" id="financiera" data-unit>
-            <span class="unit-bar" aria-hidden="true"></span>
-            <div class="unit-head">
-              <h3>Financiera</h3>
+          </div><div class="unit" id="unidad-tecnologia" role="tabpanel" aria-labelledby="tab-tecnologia" style="--c:#2BB89C;--c-ink:#17705D" data-unit="tecnologia">
+            <header class="unit-head">
+              <span class="unit-bar" aria-hidden="true"></span>
+              <p class="unit-role">Sistemas</p>
+              <h3>A+ Tecnología</h3>
+              <span class="badge badge-activa">Operativa</span>
+            </header>
+            <div class="unit-body">
+              <p class="unit-value">Software propio para operar una financiera con datos: cartera, caja y cobranzas en tiempo real.</p>
+              <dl class="unit-facts">
+                <div><dt>El problema</dt><dd>Sin sistema no hay control: la mora se ve tarde y el negocio no se puede delegar.</dd></div>
+                <div><dt>Para quién</dt><dd>Financieras en crecimiento y operaciones con más de 100 clientes que necesitan un sistema propio.</dd></div>
+              </dl>
+              <div class="unit-solutions">
+                <p class="unit-solutions-title">Soluciones</p>
+                <ul><li>Plataforma SaaS de gestión de cartera, desde la web o el celular</li><li>Desarrollo de software a medida para financieras</li><li>Informes crediticios y cobranzas (línea Plus Cobranzas)</li><li>Análisis de crédito asistido por IA (en desarrollo)</li></ul>
+              </div>
+              <div class="unit-cta"><a class="btn btn-navy" href="#tecnologia" data-track="unidad_tecnologia">Ver la tecnología</a></div>
+            </div>
+          </div><div class="unit" id="unidad-financiera" role="tabpanel" aria-labelledby="tab-financiera" style="--c:#3F65A6;--c-ink:#3A5E9C" data-unit="financiera">
+            <header class="unit-head">
+              <span class="unit-bar" aria-hidden="true"></span>
               <p class="unit-role">Capital</p>
+              <h3>+Activos Financiera</h3>
+              <span class="badge badge-evolucion">Operativa · en evolución</span>
+            </header>
+            <div class="unit-body">
+              <p class="unit-value">La financiera de las financieras: capital para que las empresas del ecosistema hagan crecer su cartera.</p>
+              <dl class="unit-facts">
+                <div><dt>El problema</dt><dd>Los bancos ven a la financiera chica como competencia: su crecimiento queda limitado a su propio capital.</dd></div>
+                <div><dt>Para quién</dt><dd>Empresas financieras formalizadas dentro del ecosistema, con historial y procesos.</dd></div>
+              </dl>
+              <div class="unit-solutions">
+                <p class="unit-solutions-title">Soluciones</p>
+                <ul><li>Operación de crédito propia con más de 1.000 clientes atendidos</li><li>Fondeo de cartera para empresas financieras del ecosistema</li><li>Evaluación con el mismo método que enseñamos</li></ul>
+              </div>
+              <div class="unit-cta"><a class="btn btn-navy" href="#contacto" data-perfil="empresario" data-track="unidad_financiera">Hablar con el equipo</a></div>
             </div>
-            <p class="unit-body">
-              La unidad de capital del holding: presta con criterio y respaldo, evalúa antes de
-              financiar. Actualmente en proceso de reestructuración para escalar sobre bases
-              sólidas — el mismo método que enseñamos, aplicado a nuestra propia operación.
-            </p>
-          </article>
+          </div>
         </div>
       </div>
     </section>
-
-    <!-- ================= 4 · TRACCIÓN ================= -->
-    <section class="section section-navy" id="traccion" aria-label="Tracción">
-      <div class="container narrow">
-        <p class="eyebrow eyebrow-light" data-reveal>Dónde estamos hoy</p>
-        <h2 class="title-xl title-light" data-reveal>Tres años validando. Un año escalando.</h2>
-        <p class="lead lead-light" data-reveal>
-          El método no nació en una pizarra: se validó durante más de tres años sobre operaciones
-          reales, con capital real y clientes reales. Hace un año dimos el salto: lanzamiento a
-          nivel nacional en Argentina y apertura internacional en la región. Hoy el ecosistema
-          forma gestores en varios países de LATAM.
-        </p>
-      </div>
+    <section class="section section-dark" id="tecnologia" aria-labelledby="tec-title">
       <div class="container">
-        <dl class="metrics" id="metrics">
-          <div class="metric">
-            <dd><span class="metric-prefix">+</span><span data-count-to="3">0</span></dd>
-            <dt>años validando el método</dt>
+        <div class="tec-grid">
+          <div>
+            <p class="eyebrow eyebrow-teal" data-reveal>Tecnología e inteligencia artificial</p>
+            <h2 class="title-xl title-light" id="tec-title" data-reveal>Del cuaderno al dato.</h2>
+            <p class="lead lead-light" data-reveal>Desarrollamos nuestro propio software para que cada empresa del ecosistema opere con información: cartera, caja y cobranzas en tiempo real. Es la base sobre la que estamos construyendo inteligencia crediticia para toda la red.</p>
+            <ol class="tec-evo" data-reveal-group>
+              <li class="tec-evo-step is-activa">
+                <span class="tec-evo-num">1</span>
+                <div><p class="tec-evo-title">Software de gestión <span class="badge badge-activa">Operativa</span></p><p>La herramienta diaria del gestor: cartera, caja y cobranzas.</p></div>
+              </li><li class="tec-evo-step is-desarrollo">
+                <span class="tec-evo-num">2</span>
+                <div><p class="tec-evo-title">Inteligencia crediticia <span class="badge badge-desarrollo">En desarrollo</span></p><p>Informes de buró, análisis con IA y alertas sobre la cartera.</p></div>
+              </li><li class="tec-evo-step is-vision">
+                <span class="tec-evo-num">3</span>
+                <div><p class="tec-evo-title">Infraestructura de crédito <span class="badge badge-vision">Visión</span></p><p>Los datos de la red conectados con capital y con empresas financieras.</p></div>
+              </li>
+            </ol>
           </div>
-          <div class="metric">
-            <dd><span data-count-to="1">0</span></dd>
-            <dt>año de escala nacional e internacional</dt>
+          <figure class="panel-wrap" data-reveal>
+          <div class="panel" id="software-panel" role="img" aria-label="Vista ilustrativa del panel de caja del software de gestión, con datos de ejemplo">
+            <div class="panel-top">
+              <span class="panel-dot" aria-hidden="true"></span>
+              <span class="panel-brand">A+ <b>Tecnología</b></span>
+              <span class="panel-title">Resumen de caja</span>
+            </div>
+            <div class="panel-grid">
+              <div class="panel-stat panel-stat-hero">
+                <span class="panel-label">Caja actual</span>
+                <span class="panel-value">$ 1.240.000</span>
+              </div><div class="panel-stat">
+                <span class="panel-label">Recaudo del día</span>
+                <span class="panel-value">$ 312.000</span>
+              </div><div class="panel-stat">
+                <span class="panel-label">Capital prestado</span>
+                <span class="panel-value">$ 860.000</span>
+              </div><div class="panel-stat">
+                <span class="panel-label">Mora</span>
+                <span class="panel-value warn">$ 54.000</span>
+              </div>
+            </div>
+            <div class="panel-progress">
+              <div class="panel-progress-head"><span>Recaudo de hoy</span><span class="teal">78%</span></div>
+              <div class="panel-progress-track"><span class="panel-progress-fill" id="panel-progress-fill"></span></div>
+            </div>
+            <div class="panel-alert"><span class="panel-alert-dot" aria-hidden="true"></span>3 cuotas vencen hoy · aviso enviado</div>
           </div>
-          <div class="metric">
-            <dd><span class="metric-prefix">+</span><span data-count-to="200">0</span></dd>
-            <dt>gestores financieros en formación</dt>
+          <figcaption class="panel-caption">Vista ilustrativa con datos de ejemplo.</figcaption>
+        </figure>
+        </div>
+
+        <div class="tec-matrix" data-reveal-group>
+          <div class="tec-col is-activa">
+            <p class="tec-col-title"><span class="dot" aria-hidden="true"></span>Disponible hoy</p>
+            <ul><li>Administración de préstamos</li><li>Gestión de cartera y cuotas</li><li>Control de caja y cobranzas</li><li>Métricas financieras en tiempo real</li><li>Acceso web y móvil</li><li>Desarrollo a medida para financieras</li></ul>
+          </div><div class="tec-col is-desarrollo">
+            <p class="tec-col-title"><span class="dot" aria-hidden="true"></span>En desarrollo</p>
+            <ul><li>Informes crediticios por API de buró</li><li>Análisis de riesgo crediticio con IA</li><li>Evaluación y aprobación de créditos</li><li>Automatización de procesos y alertas</li></ul>
+          </div><div class="tec-col is-vision">
+            <p class="tec-col-title"><span class="dot" aria-hidden="true"></span>Hoja de ruta</p>
+            <ul><li>IA conversacional para la operación</li><li>Integraciones financieras</li></ul>
           </div>
-          <div class="metric">
-            <dd><span data-count-to="4">0</span></dd>
-            <dt>unidades de negocio integradas</dt>
-          </div>
-        </dl>
+        </div>
       </div>
     </section>
-
-    <!-- ================= 5 · QUIÉNES SOMOS ================= -->
-    <section class="section section-warm" id="quienes-somos" aria-label="Quiénes somos">
+    <section class="section section-warm" id="presencia" aria-labelledby="pres-title">
+      <div class="container pres-grid">
+        <div class="pres-copy">
+          <p class="eyebrow" data-reveal>Presencia y expansión internacional</p>
+          <h2 class="title-xl" id="pres-title" data-reveal>Un modelo probado, listo para la región.</h2>
+          <p class="lead" data-reveal>El modelo se construyó y se validó en Argentina. Hoy lo replicamos en la región junto a equipos legales y contables locales, para que cada empresario financiero opere con la estructura que exige su país.</p>
+          <ul class="countries" data-reveal-group>
+            <li><button type="button" class="country" data-pais="AR" aria-pressed="false">
+              <span class="country-name"><span class="dot is-operativa" aria-hidden="true"></span>Argentina</span>
+              <span class="country-level">Casa matriz</span>
+              <span class="country-detail">Donde nació y se validó el modelo. Sede del holding, operación financiera propia y las cuatro unidades de negocio en funcionamiento.</span>
+            </button></li><li><button type="button" class="country" data-pais="CO" aria-pressed="false">
+              <span class="country-name"><span class="dot is-comercial" aria-hidden="true"></span>Colombia</span>
+              <span class="country-level">Operación con aliados locales</span>
+              <span class="country-detail">Constitución de empresas financieras, pagarés y estructura legal y contable, con un equipo aliado en Cali.</span>
+            </button></li><li><button type="button" class="country" data-pais="MX" aria-pressed="false">
+              <span class="country-name"><span class="dot is-comercial" aria-hidden="true"></span>México</span>
+              <span class="country-level">Operación con aliados locales</span>
+              <span class="country-detail">Constitución de sociedades, contratos y pagarés adaptados a la normativa local, con un equipo legal y contable aliado.</span>
+            </button></li>
+          </ul>
+          <p class="pres-note">En cada país trabajamos con estudios legales y contables locales, para que la estructura de cada empresa cumpla con la normativa vigente.</p>
+        </div>
+        <figure class="map" data-reveal>
+          <svg class="map-svg" viewBox="0 0 520 640" role="img" aria-labelledby="map-title" focusable="false">
+            <title id="map-title">Mapa de Latinoamérica con la presencia de +Activos Holding en Argentina, Colombia, México</title>
+            <g><path class="map-country is-operativa" data-pais="AR" d="M305,602.7L307.3,607.4L310.4,615.2L318.4,621.5L327.1,624.2L324.3,629.5L318.4,630.1L315.3,626.3L311.6,626L305,626ZM372.9,415.2L371.3,421L369.7,428.4L369.7,435.7L368.4,437.3L367.9,442.1L367.5,446L375.3,452.4L374.5,457.7L378.3,461L378,464.8L372.1,474.7L362.9,478.9L350.6,480.6L343.8,479.8L345.1,484.5L343.8,490.5L345,494.6L341.3,497.5L335,498.6L329,495.6L326.6,497.8L327.5,506L331.7,508.5L335.1,505.9L336.9,510.2L331.2,512.8L326.3,518L325.4,526.7L323.9,531.3L318.1,531.3L313.2,535.8L311.5,542.5L317.5,549.1L323.4,550.9L321.3,559.1L314,564.3L310,575.4L304.4,579.2L301.9,583.7L303.9,594L308,599.8L305.4,599.3L299.7,597.7L284.7,596.3L282.2,590.6L282.3,583.2L278.2,583.8L276,580.3L275.5,570.2L280.2,566L282.2,560.1L281.5,555.5L284.7,547.7L287,535.9L286.3,530.8L289,529.1L288.4,525.9L285.5,524.1L287.5,520.5L284.7,517.3L283.3,507.6L285.8,505.9L284.7,495.9L286.2,487.6L287.9,480.5L291.5,477.6L289.7,470L289.7,462.9L294.3,457.9L294.2,451.5L297.7,444.2L297.7,437.4L296.1,436.1L293.3,423.5L297.1,416.1L296.5,409.2L298.7,402.8L302.7,396.3L307.1,392L305.2,389.2L306.5,387L306.3,375.7L313,372.3L315.2,365.3L314.4,363.7L319.5,357.6L327.6,359.3L331.2,364.1L333.6,358.7L340.7,359L341.7,360.4L353,371.4L358,372.4L365.6,377.4L371.9,380L372.8,383.1L366.7,393.5L372.9,395.4L379.9,396.5L384.8,395.3L390.3,390L391.3,384L394.4,382.7L397.5,386.6L397.4,392.1L392.2,395.9L388,398.8L381.1,405.6Z"><title>Argentina — Casa matriz</title></path><path class="map-base" d="M305,602.7L305,626L311.6,626L315.3,626.3L313.3,630.6L308,634L304.9,633.6L301.3,632.8L296.8,629.5L290.4,627.9L282.6,622L276.3,616.3L267.8,604.7L272.9,606.9L281.6,613.8L289.7,617.5L292.9,612.8L294.9,605.7L300.6,601.5ZM299.1,329.8L302.1,334.2L302.9,338.9L306.2,341.7L304.2,348L307.5,355.4L310,364.6L314.4,363.7L315.2,365.3L313,372.3L306.3,375.7L306.5,387L305.2,389.2L307.1,392L302.7,396.3L298.7,402.8L296.5,409.2L297.1,416.1L293.3,423.5L296.1,436.1L297.7,437.4L297.7,444.2L294.2,451.5L294.3,457.9L289.7,462.9L289.7,470L291.5,477.6L287.9,480.5L286.2,487.6L284.7,495.9L285.8,505.9L283.3,507.6L284.7,517.3L287.5,520.5L285.5,524.1L288.4,525.9L289,529.1L286.3,530.8L287,535.9L284.7,547.7L281.5,555.5L282.2,560.1L280.2,566L275.5,570.2L276,580.3L278.2,583.8L282.3,583.2L282.2,590.6L284.7,596.3L299.7,597.7L305.4,599.3L299.9,599.2L296.9,601.7L291.4,605.4L290.4,615L287.7,615.3L280.8,611.9L273.7,604.7L266.1,598.9L264.1,592.6L265.9,586.8L262.8,580.3L262,564.1L264.6,555.2L271.1,548.2L261.8,545.6L267.6,537.7L269.7,523.2L276.6,526.3L279.8,508.7L275.7,506.5L273.7,516.9L269.9,515.8L271.8,503.8L273.9,488.7L276.7,483.2L274.9,475.5L274.4,466.7L277,466.5L280.8,454.1L285.1,442.1L287.7,431.1L286.3,420.3L288.1,414.4L287.4,405.6L291,397.1L292.1,383.7L294.1,369.7L296,354.7L295.6,344L294.3,334.8L297.4,333.1Z"/><path class="map-base" d="M286,95.7L286.5,99.2L286.1,101.7L284.6,102.8L286.1,104.8L286,106.5L281.9,105.4L279,105.9L275.3,105.4L272.4,106.6L269.1,104.6L269.6,102.5L275.3,103.4L280,103.9L282.2,102.5L279.4,99.7L279.4,97.2L275.5,96.2L276.9,94.4L280.7,94.6Z"/><path class="map-base" d="M286,106.5L286.1,104.8L284.6,102.8L286.1,101.7L286.5,99.2L286,95.7L286.8,94.6L291.6,94.6L295.2,96.3L296.9,96.1L298,98.4L301.3,98.3L301.1,100.2L303.9,100.5L306.9,102.9L304.6,105.5L301.7,104.1L298.9,104.4L296.8,104.1L295.7,105.2L293.4,105.6L292.4,104.1L290.4,105L287.9,109.4L286.3,108.4Z"/><path class="map-base" d="M241.2,48.1L244.1,47.6L248.2,47.8L248.3,49.6L241.6,50.7ZM248.5,46.4L253.4,49.5L252.3,54.4L251.2,53.5L251.3,49.9L248.5,47.2ZM246.1,59L247.9,59.3L250.1,64.9L250.1,68.8L248.6,69.1L247,65.3L244.7,63.3Z"/><path class="map-base" d="M350.8,594.8L358.2,588.8L363.4,591.3L367.2,587.3L372.1,591.8L370.2,595.3L361.9,598.3L359.1,594.8L353.9,599.3Z"/><path class="map-country is-comercial" data-pais="MX" d="M6,7.4L13,6.8L20.9,6L20.3,7.4L29.6,11L43.7,16.1L55.9,16L60.8,16L60.8,13L71.5,13L73.8,15.6L76.9,17.9L80.6,21L82.6,24.8L84.1,28.7L87.3,30.8L92.4,32.9L96.3,27.3L101.4,27.2L105.7,30L108.8,34.9L110.9,39L114.6,43L115.9,47.8L117.6,51L122.5,53.2L126.8,54.7L129.2,54.5L126.9,60.5L125.8,65.4L125.3,74.4L124.7,77.6L125.8,81.3L127.7,84.5L128.9,89.6L133,94.5L134.5,98.2L136.9,101.5L143.4,103.2L146,105.9L151.4,104.1L156.1,103.4L160.7,102.3L164.6,101.1L168.5,98.5L170,94.7L170.5,89.1L171.5,87.2L175.7,85.5L182.2,83.9L187.7,84.2L191.4,83.6L192.9,85L192.7,88.2L189.4,92.1L187.9,96.1L189.1,97.3L188.1,100.1L186.6,105.1L185,103.5L183.7,103.6L182.6,103.7L180.4,107.6L179.2,106.8L178.5,107.1L178.5,108.1L172.8,108L167.1,108L167.1,111.7L164.3,111.7L166.6,113.8L168.9,115.3L169.6,116.7L170.6,117.1L170.4,119.3L162.5,119.3L159.5,124.5L160.4,125.7L159.7,127.2L159.5,129.1L152.6,122.2L149.4,120.1L144.3,118.4L140.9,118.9L135.9,121.3L132.8,122L128.5,120.3L123.9,119L118.1,116.1L113.5,115.2L106.5,112.2L101.3,109.1L99.8,107.4L96.3,107L90,104.9L87.5,102L80.8,98.3L77.7,94.1L76.3,90.9L78.3,90.3L77.7,88.4L79.1,86.7L79.1,84.4L77.1,81.4L76.5,78.8L74.4,75.4L69,68.8L62.8,63.5L59.8,59.2L54.5,56.5L53.4,54.8L54.3,50.5L51.2,48.9L47.5,45.6L46,40.7L42.7,40.2L39.1,36.5L36.2,33L36,30.9L32.6,25.5L30.5,20L30.6,17.3L26.1,14.4L24,14.7L20.5,12.7L19.5,15.7L20.6,19.1L21.2,24.5L23.3,27.4L27.8,32.3L28.9,34L29.8,34.5L30.6,36.9L31.7,36.8L32.9,41.3L34.8,43L36.1,45.5L40,49L42,55.4L43.9,58.4L45.6,61.6L45.9,65.2L48.9,65.4L51.4,68.5L53.6,71.5L53.5,72.7L50.9,75.1L49.8,75.1L48.1,71L44.1,67.2L39.7,63.9L36.5,62.2L36.7,57.2L35.8,53.5L32.8,51.4L28.6,48.3L27.8,49.2L26.2,47.4L22.4,45.7L18.8,41.7L19.2,41.2L21.8,41.5L24.1,38.9L24.3,35.8L19.6,30.8L15.9,28.8L13.7,24.4L11.4,19.7L8.5,13.9Z"><title>México — Operación con aliados locales</title></path><path class="map-base" d="M372.9,415.2L376.8,414.5L383,420L385.3,419.8L391.7,424.4L396.5,428.4L400.1,433.4L397.4,436.9L399.1,441.1L396.4,445.8L389.4,449.9L384.9,448.4L381.5,449.2L375.9,446L371.7,446.2L367.9,442.1L368.4,437.3L369.7,435.7L369.7,428.4L371.3,421Z"/><path class="map-base" d="M399.1,441.1L397.4,436.9L400.1,433.4L396.5,428.4L391.7,424.4L385.3,419.8L383,420L376.8,414.5L372.9,415.2L381.1,405.6L388,398.8L392.2,395.9L397.4,392.1L397.5,386.6L394.4,382.7L391.3,384L392.5,380L393.4,376L393.4,372.3L391.2,371.1L388.9,372.2L386.6,371.9L385.8,369.3L385.3,363.1L384.1,361.1L380,359.3L377.4,360.6L370.9,359.4L371.3,350.4L369.5,346.7L371.4,345.4L370.8,341.6L372.5,338.8L373.6,333.6L372.2,329.6L368.8,327.8L368.1,325.3L369.1,321.5L357.2,321.3L354.9,313.8L356.7,313.7L356.6,311L355.4,309.1L355.1,305.4L351.5,303.5L347.6,303.6L345.1,301.8L340.9,300.5L338.5,298.2L331.6,297.1L324.9,291.5L325.4,287.3L324.7,284.8L325.3,280.1L317.2,281.2L314,283.6L308.6,286.1L307.2,288L304,288.1L299.5,287.6L296,288.7L293.2,288L293.6,278.4L288.5,282.1L283.1,282L280.8,278.6L276.7,278.3L278,275.6L274.5,271.8L272,266.2L273.6,265.1L273.6,262.4L277.3,260.6L276.7,257.3L278.3,255.1L278.7,252.2L285.8,248L290.8,246.8L291.6,245.9L297.2,246.2L300,229.3L300.1,226.6L299.2,223.1L296.4,220.8L296.5,216.3L299.9,215.3L301.2,216L301.4,213.6L297.8,213L297.7,209.1L309.7,209.2L311.7,207.1L313.4,209.1L314.7,212.7L315.8,211.9L319.2,215.2L324,214.8L325.2,212.9L329.8,211.5L332.3,210.5L333,207.9L337.4,206.1L337.1,204.8L331.9,204.3L331,200.4L331.3,196.2L328.5,194.6L329.7,194.1L334.2,194.9L339.1,196.4L340.9,195L345.4,194L352.2,191.7L354.5,189.3L353.7,187.6L356.9,187.3L358.3,188.7L357.5,191.4L359.6,192.4L361,195.2L359.3,197.4L358.4,202.7L359.9,205.8L360.4,208.7L364.2,211.6L367.2,211.9L367.9,210.6L369.8,210.4L372.6,209.3L374.6,207.7L378,208.2L379.5,208L382.9,208.5L383.4,207.2L382.4,206L383,204.2L385.5,204.7L388.4,204.1L392,205.4L394.6,206.7L396.6,205L397.9,205.3L398.8,207L401.7,206.6L404.1,204.2L406,199.7L409.6,194L411.7,193.7L413.3,197.2L416.7,208L420,209L420.2,213.2L415.6,218.3L417.5,220.2L428.4,221.1L428.6,227.3L433.3,223.3L441,225.5L451.3,229.2L454.3,232.9L453.3,236.3L460.4,234.4L472.4,237.6L481.6,237.4L490.7,242.5L498.6,249.4L503.4,251.2L508.6,251.5L510.9,253.4L513,261.3L514,265.1L511.5,275.4L508.4,279.4L499.7,288.2L495.8,295.3L491.2,300.8L489.7,300.9L488,305.5L488.4,317.5L486.7,327.4L486,331.7L484.1,334.2L483,342.9L476.7,351.5L475.7,358.3L470.7,361.2L469.2,365.2L462.5,365.2L452.8,367.8L448.5,370.8L441.6,372.8L434.4,378.2L429.1,384.9L428.2,390.1L429.2,393.9L428.1,400.9L426.7,404.3L422.4,408.2L415.6,420.7L410.1,426.5L405.9,429.9L403.1,436.8Z"/><path class="map-base" d="M299.5,287.6L304,288.1L307.2,288L308.6,286.1L314,283.6L317.2,281.2L325.3,280.1L324.7,284.8L325.4,287.3L324.9,291.5L331.6,297.1L338.5,298.2L340.9,300.5L345.1,301.8L347.6,303.6L351.5,303.5L355.1,305.4L355.4,309.1L356.6,311L356.7,313.7L354.9,313.8L357.2,321.3L369.1,321.5L368.1,325.3L368.8,327.8L372.2,329.6L373.6,333.6L372.5,338.8L370.8,341.6L371.4,345.4L369.5,346.7L369.4,344.7L363.7,341.3L357.9,341.2L347.2,343.2L344.2,348.9L344.1,352.5L341.7,360.4L340.7,359L333.6,358.7L331.2,364.1L327.6,359.3L319.5,357.6L314.4,363.7L310,364.6L307.5,355.4L304.2,348L306.2,341.7L302.9,338.9L302.1,334.2L299.1,329.8L303,322.8L300.3,317.4L301.7,315.3L300.6,312.9L303,309.7L303.2,304.3L303.5,299.9L304.8,297.7Z"/><path class="map-base" d="M297.2,246.2L291.6,245.9L290.8,246.8L285.8,248L278.7,252.2L278.3,255.1L276.7,257.3L277.3,260.6L273.6,262.4L273.6,265.1L272,266.2L274.5,271.8L278,275.6L276.7,278.3L280.8,278.6L283.1,282L288.5,282.1L293.6,278.4L293.2,288L296,288.7L299.5,287.6L304.8,297.7L303.5,299.9L303.2,304.3L303,309.7L300.6,312.9L301.7,315.3L300.3,317.4L303,322.8L299.1,329.8L297.4,333.1L294.3,334.8L288.1,331L287.5,328.4L275.3,321.9L264.3,314.9L259.5,311L257,305.7L258,303.9L252.7,295.6L246.7,284L240.8,271.6L238.3,268.7L236.4,264.1L231.6,260.1L227.2,257.6L229.2,254.8L226.2,248.9L228.1,244.6L233,240.7L233.8,243.2L232,244.7L232.2,247L234.7,246.5L237.2,247.2L239.8,250.3L243.3,247.7L244.5,243.6L248.2,238.2L255.7,235.8L262.4,229.3L264.3,225.3L263.4,220.6L265.1,220L269.2,222.9L271.1,225.9L274,227.4L277.6,233.9L282.2,234.7L285.6,233.1L287.9,234.1L291.5,233.6L296.3,236.5L292.3,242.8L294.1,242.9Z"/><path class="map-country is-comercial" data-pais="CO" d="M315.8,211.9L314.7,212.7L313.4,209.1L311.7,207.1L309.7,209.2L297.7,209.1L297.8,213L301.4,213.6L301.2,216L299.9,215.3L296.5,216.3L296.4,220.8L299.2,223.1L300.1,226.6L300,229.3L297.2,246.2L294.1,242.9L292.3,242.8L296.3,236.5L291.5,233.6L287.9,234.1L285.6,233.1L282.2,234.7L277.6,233.9L274,227.4L271.1,225.9L269.2,222.9L265.1,220L263.4,220.6L260.8,219.1L257.8,217.1L256,218.1L250.8,217.2L249.3,214.6L248.1,214.7L242,211.2L241.1,209.2L243.4,208.8L243.2,205.7L244.6,203.5L247.7,203L250.3,199.2L252.6,195.9L250.3,194.5L251.5,190.9L250.1,185.2L251.4,183.6L250.5,178.3L248,175L248.8,172L250.7,172.5L251.9,170.6L250.5,166.9L251.2,166L254.4,166.2L259,161.9L261.6,161.2L261.6,159.1L262.8,153.8L266.3,150.9L270.2,150.8L270.7,149.5L275.5,150L280.4,146.8L282.8,145.4L285.7,142.4L287.9,142.8L289.5,144.4L288.3,146.6L284.4,147.6L282.8,150.8L280.4,152.6L278.6,154.9L277.9,159.4L276.2,163L279.4,163.4L280.2,166.3L281.5,167.7L282,170.2L281.3,172.5L281.5,173.8L283,174.3L284.5,176.5L292.4,175.9L296,176.7L300.3,182L302.8,181.3L307.3,181.7L310.8,181L313,182L311.8,185.4L310.5,187.4L310,191.9L311.2,196L313,197.8L313.2,199.2L310.1,202.3L312.3,203.6L313.9,205.8Z"><title>Colombia — Operación con aliados locales</title></path><path class="map-base" d="M251.2,166L250.5,166.9L251.9,170.6L250.7,172.5L248.8,172L248,175L245.9,173.2L244.6,169.9L246.1,168.2L244.6,167.8L243.4,165.7L240.3,164L237.6,164.4L236.4,166.5L233.9,168.1L232.5,168.3L231.9,169.6L234.9,173L233.2,173.8L232.3,174.7L229.4,175L228.4,171.3L227.6,172.4L225.5,172L224.3,169.5L221.8,169.1L220.2,168.4L217.5,168.4L217.3,169.7L216.6,168.8L216.9,167.6L217.5,166.3L217.2,165.2L218.1,164.4L216.9,163.5L216.8,161L219.2,160.4L221.4,162.7L221.3,164L223.8,164.3L224.3,163.8L226,165.3L229.1,164.8L231.7,163.3L235.4,162L237.5,160.1L240.9,160.5L240.7,161.1L244.2,161.3L246.9,162.4L248.9,164.3Z"/><path class="map-base" d="M219.2,160.4L216.8,161L216.9,163.5L218.1,164.4L217.2,165.2L217.5,166.3L216.9,167.6L216.6,168.8L213.3,167.4L212,166.1L212.7,165L212.5,163.6L210.8,162.1L208.4,160.9L206.3,160.1L205.8,158.3L204.2,157.2L204.6,159L203.4,160.5L202,158.7L200,158.1L199.2,156.9L199.2,155L200,153L198.3,152.1L199.7,150.9L200.6,150.1L204.7,151.7L206.1,150.9L208.1,151.4L209.1,152.7L210.9,153.2L212.4,151.8L213.9,155.2L216.3,157.8Z"/><path class="map-base" d="M212.4,151.8L210.9,153.2L209.1,152.7L208.1,151.4L206.1,150.9L204.7,151.7L200.6,150.1L199.7,150.9L197.6,148.9L194.7,146.4L193.3,144.2L190.7,142.3L187.6,139.4L188.3,138.4L189.3,139.4L189.8,138.9L191.7,138.7L192.5,137.2L193.4,137.2L193.3,134.1L194.7,133.9L196,133.9L197.3,132.2L199.1,133.5L199.8,132.7L200.9,132L203.1,130.2L203.2,128.9L203.8,129L204.6,127.5L205.2,127.3L206.2,128.3L207.5,128.5L208.8,127.7L210.4,127.7L212.5,126.9L213.4,126L215.5,126.1L215,126.8L214.7,128.2L215.3,130.5L213.9,132.7L213.2,135.2L213,138L213.3,139.7L213.5,142.5L212.5,143.1L212,145.8L212.4,147.5L211.2,149.1L211.4,150.8Z"/><path class="map-base" d="M215.5,126.1L213.4,126L212.5,126.9L210.4,127.7L208.8,127.7L207.5,128.5L206.2,128.3L205.2,127.3L204.6,127.5L203.8,129L203.2,128.9L203.1,130.2L200.9,132L199.8,132.7L199.1,133.5L197.3,132.2L196,133.9L194.7,133.9L193.3,134.1L193.4,137.2L192.5,137.2L191.7,138.7L189.8,138.9L188.7,137L186.9,136.4L187.3,133.9L186.5,133.2L185.2,132.7L182.5,133.5L182.3,132.6L180.4,131.6L179.1,130.3L177.2,129.8L178.5,128.2L178,126.9L178.5,125.7L181.4,123.9L184.2,121.5L184.9,121.7L186.2,120.6L188,120.5L188.5,121L189.5,120.7L192.4,121.3L195.2,121.1L197.2,120.4L197.9,119.7L199.9,120L201.3,120.5L203,120.3L204.2,119.8L207,120.6L208,120.8L209.9,122L211.6,123.4L213.9,124.4Z"/><path class="map-base" d="M177.2,129.8L179.1,130.3L180.4,131.6L182.3,132.6L182.5,133.5L185.2,132.7L186.5,133.2L187.3,133.9L186.9,136.4L186.2,137.9L182.6,137.8L180.4,137.2L177.8,135.9L174.4,135.5L172.7,134.2L172.9,133.2L175,131.6L176.1,130.9L175.8,130.2Z"/><path class="map-base" d="M159.5,129.1L159.7,127.2L160.4,125.7L159.5,124.5L162.5,119.3L170.4,119.3L170.6,117.1L169.6,116.7L168.9,115.3L166.6,113.8L164.3,111.7L167.1,111.7L167.1,108L172.8,108L178.5,108.1L178.5,113.2L178,120.5L179.9,120.5L181.9,121.6L182.4,120.7L184.2,121.5L181.4,123.9L178.5,125.7L178,126.9L178.5,128.2L177.2,129.8L175.8,130.2L176.1,130.9L175,131.6L172.9,133.2L172.7,134.2L169.5,133.1L165.7,132.9L162.8,131.7Z"/><path class="map-base" d="M178.5,108.1L178.5,107.1L179.2,106.8L180.4,107.6L182.6,103.7L183.7,103.6L183.8,104.5L184.9,104.6L184.8,106.3L183.8,109.1L184.4,110.1L183.7,112.5L184.1,113.1L183.4,116.3L182.2,118L181.1,118.2L179.9,120.5L178,120.5L178.5,113.2Z"/><path class="map-base" d="M353.7,187.6L354.5,189.3L352.2,191.7L345.4,194L340.9,195L339.1,196.4L334.2,194.9L329.7,194.1L328.5,194.6L331.3,196.2L331,200.4L331.9,204.3L337.1,204.8L337.4,206.1L333,207.9L332.3,210.5L329.8,211.5L325.2,212.9L324,214.8L319.2,215.2L315.8,211.9L313.9,205.8L312.3,203.6L310.1,202.3L313.2,199.2L313,197.8L311.2,196L310,191.9L310.5,187.4L311.8,185.4L313,182L310.8,181L307.3,181.7L302.8,181.3L300.3,182L296,176.7L292.4,175.9L284.5,176.5L283,174.3L281.5,173.8L281.3,172.5L282,170.2L281.5,167.7L280.2,166.3L279.4,163.4L276.2,163L277.9,159.4L278.6,154.9L280.4,152.6L282.8,150.8L284.4,147.6L288.3,146.6L288.2,148L284.5,148.8L286.6,151.6L286.5,154.9L283.8,158.6L286.1,163.5L288.8,163.1L290.1,158.6L288.2,156.4L287.9,151.6L295.6,149.1L294.8,146.1L296.9,144.1L299.1,148.6L303.5,148.7L307.5,152.2L307.7,154.2L313.2,154.3L319.8,153.6L323.3,156.4L328.1,157.2L331.5,155.3L331.6,153.7L339.2,153.3L346.6,153.2L341.4,155.1L343.5,158L348.4,158.5L353.1,161.6L354.1,166.6L357.3,166.4L359.7,167.9L354.8,171.6L354.3,173.8L356.4,176.1L354.9,177.3L351.1,178.3L351.2,181.2L349.5,182.9Z"/><path class="map-base" d="M379.5,208L378,208.2L374.6,207.7L372.6,209.3L369.8,210.4L367.9,210.6L367.2,211.9L364.2,211.6L360.4,208.7L359.9,205.8L358.4,202.7L359.3,197.4L361,195.2L359.6,192.4L357.5,191.4L358.3,188.7L356.9,187.3L353.7,187.6L349.5,182.9L351.2,181.2L351.1,178.3L354.9,177.3L356.4,176.1L354.3,173.8L354.8,171.6L359.7,167.9L363.8,170.2L367.6,174.3L367.7,177.4L370.1,177.6L373.4,180.6L375.8,182.8L374.8,188.4L371.1,190L371.4,191.4L370.3,194.6L373,199.1L375,199.1L375.8,202.6Z"/><path class="map-base" d="M392,205.4L388.4,204.1L385.5,204.7L383,204.2L382.4,206L383.4,207.2L382.9,208.5L379.5,208L375.8,202.6L375,199.1L373,199.1L370.3,194.6L371.4,191.4L371.1,190L374.8,188.4L375.8,182.8L383.2,184L383.8,182.9L388.8,182.5L395.4,184.1L392.3,189.4L392.7,193.7L395.2,197.3L394.1,200L393.5,202.8Z"/><path class="map-base" d="M263.4,220.6L264.3,225.3L262.4,229.3L255.7,235.8L248.2,238.2L244.5,243.6L243.3,247.7L239.8,250.3L237.2,247.2L234.7,246.5L232.2,247L232,244.7L233.8,243.2L233,240.7L236.3,236.1L235,233.4L232.6,236.2L229,233.5L230.2,231.8L229.2,226.2L231.3,225.3L232.5,221.4L234.8,217.4L234.3,214.9L237.7,213.6L242,211.2L248.1,214.7L249.3,214.6L250.8,217.2L256,218.1L257.8,217.1L260.8,219.1Z"/><path class="map-base" d="M319.5,103.5L322.6,104.1L323.7,105.4L322.2,107L317.5,107L313.9,107.2L313.6,104.4L314.4,103.5Z"/><path class="map-base" d="M249.9,103.7L254.1,104.2L257.3,105.8L258.3,107.6L254,107.7L252.1,108.8L248.7,107.7L245.2,105.4L245.9,103.9L248.5,103.4Z"/><path class="map-base" d="M220.9,72.6L226.2,73.1L231.1,73.2L236.9,75.5L239.3,77.9L245.1,77.2L247.3,78.7L252.5,82.9L256.3,85.8L258.4,85.8L262,87.1L261.6,89L266.1,89.2L270.8,91.9L270.1,93.5L266,94.3L261.8,94.6L257.6,94.1L248.7,94.7L252.9,91.1L250.4,89.4L246.4,88.9L244.3,87L242.8,83.3L239.3,83.5L233.6,81.7L231.7,80.3L223.7,79.3L221.5,78L223.8,76.3L217.8,76L213.4,79.5L210.8,79.6L209.9,81.2L206.9,81.9L204.2,81.3L207.5,79.2L208.8,76.8L211.6,75.3L214.8,74L219.4,73.4Z"/><path class="map-base" d="M369.5,346.7L371.3,350.4L370.9,359.4L377.4,360.6L380,359.3L384.1,361.1L385.3,363.1L385.8,369.3L386.6,371.9L388.9,372.2L391.2,371.1L393.4,372.3L393.4,376L392.5,380L391.3,384L390.3,390L384.8,395.3L379.9,396.5L372.9,395.4L366.7,393.5L372.8,383.1L371.9,380L365.6,377.4L358,372.4L353,371.4L341.7,360.4L344.1,352.5L344.2,348.9L347.2,343.2L357.9,341.2L363.7,341.3L369.4,344.7Z"/><path class="map-base" d="M347.8,152.9L351.4,152.1L352.7,152.4L352.4,157L347.3,157.7L346.2,157.1L348,155.4Z"/></g><g><circle class="map-pin is-operativa" data-pais="AR" cx="337" cy="478" r="6"/><circle class="map-pin is-comercial" data-pais="CO" cx="278" cy="195" r="6"/><circle class="map-pin is-comercial" data-pais="MX" cx="99" cy="70" r="6"/></g>
+          </svg>
+          <figcaption class="map-legend">
+            <span><span class="dot is-operativa" aria-hidden="true"></span>Casa matriz</span><span><span class="dot is-comercial" aria-hidden="true"></span>Operación con aliados locales</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="section section-warm section-story" id="nosotros" aria-labelledby="nos-title">
       <div class="container narrow">
-        <p class="eyebrow" data-reveal>Quién está detrás</p>
-        <h2 class="title-xl" data-reveal>Primero lo hicimos. Después lo enseñamos.</h2>
+        <p class="eyebrow" data-reveal>Nuestra historia</p>
+        <h2 class="title-xl" id="nos-title" data-reveal>Primero lo hicimos. Después lo enseñamos.</h2>
         <div class="prose" data-reveal-group>
-          <p>+Activos no nació de un banco ni de una consultora. Nació de operar el mercado financiero alternativo desde adentro.</p>
-          <p>
-            José Manuel Quiñones empezó como empiezan miles de prestamistas en Latinoamérica: con
-            capital propio, clientes de su zona y ninguna estructura. La diferencia estuvo en lo
-            que hizo con esa experiencia. Donde otros veían un rebusque, él vio un negocio que
-            merecía método: sistemas de análisis para decidir a quién prestar, protocolos de
-            cobranza para proteger el capital, estructura legal para que cada operación tuviera
-            respaldo. Con ese orden, la cartera creció, la operación se asoció y se formalizó la
-            primera empresa financiera del grupo.
-          </p>
-          <p>
-            Y ahí apareció el verdadero hallazgo: el problema del prestamista latinoamericano no es
-            la falta de capital ni de clientes — es la falta de estructura. El mismo camino que
-            José recorrió a fuerza de prueba y error podía sistematizarse y enseñarse. Así nació
-            Academy, y alrededor de ella, las unidades que completan el recorrido: la estructura
-            legal, la tecnología, el capital.
-          </p>
-          <p>
-            Hoy +Activos es un holding de cuatro unidades construido sobre una convicción simple:
-            nadie puede profesionalizar un mercado que no operó. Nosotros venimos de ahí.
-          </p>
+          <p>+Activos no nació en un banco ni en una consultora. Nació de operar el crédito alternativo desde adentro: con capital propio, clientes reales y ninguna estructura.</p>
+          <p>José Manuel Quiñones empezó trabajando doce horas por día y formándose en sus ratos libres. Su primera financiera creció local por local hasta superar los 500 clientes. En el camino aprendió lo que hoy enseñamos: el problema del prestamista latinoamericano no es la falta de clientes, es la falta de estructura.</p>
+          <p>Ese método se convirtió en Academy, y alrededor de la formación se integraron la estructura legal, la tecnología y el capital. Hoy +Activos es un holding con cuatro unidades y una convicción simple: nadie puede profesionalizar un mercado que no operó.</p>
         </div>
       </div>
 
       <div class="container founder-grid">
         <figure class="founder-photo" data-parallax>
           <picture>
-            <source srcset="fundador.webp" type="image/webp" />
-            <img src="./fundador.jpg" alt="José Manuel Quiñones, fundador y CEO de +Activos Holding, frente a la Catedral de La Plata" loading="lazy" width="878" height="988" />
+            <source srcset="fundador-evento.webp" type="image/webp" />
+            <img src="./fundador-evento.jpg" alt="José Manuel Quiñones, fundador y CEO de +Activos Holding, de cuerpo entero junto al roll-up de la marca en un evento nacional de la comunidad" loading="lazy" decoding="async" width="1000" height="1178" />
           </picture>
         </figure>
         <blockquote class="founder-quote" data-quote>
@@ -373,205 +450,256 @@
             <span class="quote-l">no importa cuánto tiempo me lleve.</span>
             <span class="quote-l quote-remate">Fe y determinación son las dos palabras que más me definen.»</span>
           </p>
-          <footer>
-            <span class="quote-dash" aria-hidden="true"></span>
-            <cite>José Manuel Quiñones, Fundador &amp; CEO</cite>
-          </footer>
+          <footer><span class="quote-dash" aria-hidden="true"></span><cite>José Manuel Quiñones, Fundador &amp; CEO</cite></footer>
         </blockquote>
       </div>
 
-      <!-- Timeline de la empresa -->
       <div class="container narrow">
         <ol class="timeline" id="timeline">
           <span class="timeline-rail" aria-hidden="true"><span class="timeline-rail-fill" id="timeline-rail-fill"></span></span>
           <li class="milestone" data-milestone>
             <span class="milestone-dot" aria-hidden="true"></span>
-            <h3>La operación</h3>
-            <p>Primeros préstamos con capital propio a comerciantes locales. El método se construye en la calle, no en el escritorio.</p>
-          </li>
-          <li class="milestone" data-milestone>
+            <p class="milestone-period">Los inicios</p>
+            <h3>Autoformación y trabajo</h3>
+            <p>José trabaja jornadas de doce horas en una planta petroquímica y se forma en sus tiempos libres, buscando el vehículo para emprender.</p>
+          </li><li class="milestone" data-milestone>
             <span class="milestone-dot" aria-hidden="true"></span>
-            <h3>La estructura</h3>
-            <p>La operación se asocia y se formaliza: nace la primera empresa financiera del grupo.</p>
-          </li>
-          <li class="milestone" data-milestone>
+            <p class="milestone-period">Primera empresa</p>
+            <h3>Cash XXI</h3>
+            <p>Un local de préstamos personales y financiación de electrodomésticos. Luego dos más, replicando la estructura hasta superar los 500 clientes.</p>
+          </li><li class="milestone" data-milestone>
             <span class="milestone-dot" aria-hidden="true"></span>
+            <p class="milestone-period">El método</p>
             <h3>La validación</h3>
-            <p>Más de tres años operando y perfeccionando el método sobre carteras reales.</p>
-          </li>
-          <li class="milestone" data-milestone>
+            <p>La operación se blinda con contratos, pagarés y cobranza extrajudicial. El método se prueba con un grupo de 30 personas: más del 80% vive hoy de su cartera.</p>
+          </li><li class="milestone" data-milestone>
             <span class="milestone-dot" aria-hidden="true"></span>
+            <p class="milestone-period">2021</p>
+            <h3>Se suma Alberto Rojas</h3>
+            <p>Empieza como gestor poniendo a prueba la metodología y logra su independencia financiera con ella.</p>
+          </li><li class="milestone" data-milestone>
+            <span class="milestone-dot" aria-hidden="true"></span>
+            <p class="milestone-period">2023</p>
+            <h3>Nace la sociedad +Activos</h3>
+            <p>La operación se constituye como sociedad. Su financiera escala a más de 1.000 clientes.</p>
+          </li><li class="milestone" data-milestone>
+            <span class="milestone-dot" aria-hidden="true"></span>
+            <p class="milestone-period">2025</p>
             <h3>El método se enseña</h3>
-            <p>Nace Academy: la experiencia acumulada se convierte en formación. La comunidad supera los 200 gestores.</p>
-          </li>
-          <li class="milestone" data-milestone>
+            <p>Academy se lanza a nivel nacional e internacional. Alrededor de la formación se integran la estructura legal, la tecnología y el capital.</p>
+          </li><li class="milestone" data-milestone>
             <span class="milestone-dot" aria-hidden="true"></span>
+            <p class="milestone-period">2026</p>
             <h3>El holding regional</h3>
-            <p>Lanzamiento nacional e internacional: cuatro unidades integradas operando en LATAM.</p>
+            <p>Primer encuentro presencial de la comunidad en La Plata, encuentro de cierre de año en Buenos Aires, lanzamiento en Colombia, equipo legal en México y estructura directiva propia.</p>
           </li>
         </ol>
+      </div>
 
-        <!-- Equipo directivo -->
-        <div class="team" data-reveal-group>
-          <h3 class="team-title">Equipo directivo</h3>
-          <div class="team-grid">
-            <article class="person">
-              <span class="person-photo">
-                <picture>
-                  <source srcset="./assets/jose-quinones-BzBEo8D_.webp" type="image/webp" />
-                  <img src="./assets/jose-quinones-Dc2cUY0o.jpg" alt="Retrato de José Manuel Quiñones" loading="lazy" width="600" height="600" />
-                </picture>
-              </span>
-              <h4>José Manuel Quiñones</h4>
-              <p>Fundador &amp; CEO</p>
-            </article>
-            <article class="person">
-              <span class="person-photo">
-                <picture>
-                  <source srcset="./assets/alberto-rojas-DtbM7Lh5.webp" type="image/webp" />
-                  <img src="./assets/alberto-rojas-Cj8KMM6L.jpg" alt="Retrato de Alberto Rojas" loading="lazy" width="440" height="440" />
-                </picture>
-              </span>
-              <h4>Alberto Rojas</h4>
-              <p>Cofundador &amp; COO</p>
-            </article>
+      <div class="container">
+        <div class="mvv" data-reveal-group>
+          <div class="mvv-item"><p class="mvv-label">Propósito</p><p>Profesionalizar, digitalizar y transformar el mercado crediticio alternativo de Latinoamérica, para generar oportunidades y promover la inclusión financiera.</p></div>
+          <div class="mvv-item"><p class="mvv-label">Misión</p><p>Convertir prestamistas informales en empresas financieras profesionales, sostenibles y escalables, integrando formación, estructura legal y contable, tecnología y capital.</p></div>
+          <div class="mvv-item"><p class="mvv-label">Visión</p><p>Ser la infraestructura tecnológica y empresarial del mercado crediticio alternativo de Latinoamérica.</p></div>
+        </div>
+        <ul class="values" data-reveal-group>
+          <li><p class="value-name">Fe y determinación</p><p>Fijar el objetivo y sostenerlo el tiempo que haga falta.</p></li><li><p class="value-name">Primero hacerlo</p><p>Enseñamos lo que operamos. El método nace de carteras reales.</p></li><li><p class="value-name">Estructura antes que volumen</p><p>Crecer con contratos, procesos y control de riesgo.</p></li><li><p class="value-name">Transparencia</p><p>Separar lo que hacemos hoy de lo que estamos construyendo.</p></li>
+        </ul>
+      </div>
+    </section>
+    <section class="section section-paper" id="liderazgo" aria-labelledby="lid-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow" data-reveal>Liderazgo y equipo directivo</p>
+          <h2 class="title-xl" id="lid-title" data-reveal>Una estructura que ejecuta más allá de su fundador.</h2>
+        </div>
+        <div class="leaders" data-reveal-group>
+          <article class="leader">
+            <span class="leader-photo"><picture>
+              <source srcset="./assets/jose-quinones-retrato-B1FXmoH0.webp" type="image/webp" />
+              <img src="./assets/jose-quinones-retrato-CuB4iGsj.jpg" alt="Retrato de José Manuel Quiñones" loading="lazy" decoding="async" width="600" height="600" />
+            </picture></span>
+            <div><h3>José Manuel Quiñones</h3><p class="leader-role">Fundador &amp; CEO</p><p class="leader-bio">Más de ocho años operando crédito alternativo. Construyó su primera financiera desde cero, local por local, hasta superar los 500 clientes, y llevó la operación de +Activos a más de 1.000. En ese camino entendió que el problema del prestamista no es la falta de clientes, sino la falta de estructura. Hoy lidera la Visión 2030, la estrategia y la asignación de capital del holding.</p></div>
+          </article><article class="leader">
+            <span class="leader-photo"><picture>
+              <source srcset="./assets/alberto-rojas-retrato-XnsOYpNe.webp" type="image/webp" />
+              <img src="./assets/alberto-rojas-retrato-Crk0aJ_4.jpg" alt="Retrato de Alberto Rojas" loading="lazy" decoding="async" width="600" height="600" />
+            </picture></span>
+            <div><h3>Alberto Rojas</h3><p class="leader-role">Cofundador &amp; COO</p><p class="leader-bio">Más de seis años en servicios financieros y dirección operativa. Llegó como gestor para poner a prueba el método y logró con él su independencia financiera: es prueba viva de que funciona. Hoy convierte la estrategia del holding en ejecución, al frente de los procesos, los equipos y la operación diaria de cada unidad de negocio.</p></div>
+          </article><article class="leader">
+            <span class="leader-photo"><picture>
+              <source srcset="./assets/nahuel-luna-retrato-vQBqk5Js.webp" type="image/webp" />
+              <img src="./assets/nahuel-luna-retrato-BQf2db2g.jpg" alt="Retrato de Nahuel Luna" loading="lazy" decoding="async" width="600" height="600" />
+            </picture></span>
+            <div><h3>Nahuel Luna</h3><p class="leader-role">CMO</p><p class="leader-bio">Más de siete años en negocios digitales y embudos de ventas. Especialista en lanzamientos, diseña cómo +Activos llega a cada empresario financiero: posicionamiento, adquisición de clientes, automatizaciones y la estructura comercial que convierte el interés en crecimiento sostenido. Lidera el marketing y el growth del ecosistema.</p></div>
+          </article><article class="leader">
+            <span class="leader-photo"><picture>
+              <source srcset="./assets/jonathan-guidi-retrato-Bv3izZHR.webp" type="image/webp" />
+              <img src="./assets/jonathan-guidi-retrato-Djeopd6_.jpg" alt="Retrato de Jonathan Guidi" loading="lazy" decoding="async" width="600" height="600" />
+            </picture></span>
+            <div><h3>Jonathan Guidi</h3><p class="leader-role">CTO</p><p class="leader-bio">Más de ocho años en tecnología. Lidera el desarrollo tecnológico del holding: el software de gestión que usan las financieras del ecosistema, los desarrollos a medida y la hoja de ruta hacia la inteligencia crediticia con IA. Convierte la experiencia operativa de +Activos en producto escalable.</p></div>
+          </article>
+        </div>
+        
+        <p class="team-note">El equipo se completa con responsables de Academy, operación financiera y atención al cliente, y con estudios legales y contables aliados en Argentina, Colombia y México.</p>
+      </div>
+    </section>
+    <section class="section section-navy" id="vision" aria-labelledby="vis-title">
+      <div class="container">
+        <div class="section-head section-head-wide">
+          <p class="eyebrow eyebrow-light" data-reveal>Visión 2030</p>
+          <h2 class="title-xl title-light" id="vis-title" data-reveal>Hacia la infraestructura crediticia de Latinoamérica.</h2>
+          <p class="lead lead-light" data-reveal>Nuestra hoja de ruta avanza en cuatro etapas. Las dos primeras ya están en marcha; las siguientes son la dirección estratégica que guía cada decisión que tomamos hoy.</p>
+        </div>
+        <ol class="stages" id="stages">
+          <li class="stage is-activa" data-stage>
+            <p class="stage-num">Etapa 01</p>
+            <h3>Profesionalización</h3>
+            <p>Educación, formación y desarrollo empresarial de operadores financieros.</p>
+            <span class="stage-status">En curso</span>
+          </li><li class="stage is-activa" data-stage>
+            <p class="stage-num">Etapa 02</p>
+            <h3>Digitalización</h3>
+            <p>Software de gestión, sistematización y automatización operativa.</p>
+            <span class="stage-status">En curso</span>
+          </li><li class="stage is-desarrollo" data-stage>
+            <p class="stage-num">Etapa 03</p>
+            <h3>Inteligencia financiera</h3>
+            <p>Inteligencia artificial, análisis crediticio, gestión de riesgo y automatización avanzada.</p>
+            <span class="stage-status">En desarrollo</span>
+          </li><li class="stage is-vision" data-stage>
+            <p class="stage-num">Etapa 04</p>
+            <h3>Infraestructura crediticia regional</h3>
+            <p>Empresas financieras, tecnología, datos y capital conectados en un mismo ecosistema.</p>
+            <span class="stage-status">Visión</span>
+          </li>
+        </ol>
+        <p class="stages-note">La visión 2030 expresa una dirección estratégica. No describe servicios disponibles hoy ni constituye un compromiso de resultados.</p>
+      </div>
+    </section>
+    <section class="section section-warm" id="alianzas" aria-labelledby="ali-title">
+      <div class="container split">
+        <div class="split-aside">
+          <p class="eyebrow" data-reveal>Inversores y alianzas estratégicas</p>
+          <h2 class="title-xl" id="ali-title" data-reveal>Construyamos el futuro del crédito juntos.</h2>
+          <p class="lead" data-reveal>El crédito alternativo no va a desaparecer: va a profesionalizarse. Quien acompañe esa transición con formación, estructura, tecnología y capital va a construir la infraestructura de un mercado que hoy los bancos no atienden.</p>
+          <div class="ali-ctas" data-reveal>
+            <a class="btn btn-navy" href="#contacto" data-perfil="alianza" data-track="alianzas_contacto">Contacto institucional</a>
+            <a class="btn btn-ghost" href="#contacto" data-perfil="inversion" data-track="inversores_contacto">Soy inversor</a>
           </div>
+        </div>
+        <div class="split-main">
+          <ul class="partners" data-reveal-group>
+            <li><h3>Inversores estratégicos</h3><p>Capital con visión de largo plazo para escalar el ecosistema.</p></li><li><h3>Empresas tecnológicas</h3><p>Datos, buró, pagos e integraciones para la operación crediticia.</p></li><li><h3>Entidades financieras</h3><p>Fondeo y productos para empresas financieras formalizadas.</p></li><li><h3>Firmas legales y contables</h3><p>Socios locales para llevar el modelo a nuevos países.</p></li><li><h3>Socios comerciales e instituciones</h3><p>Canales, educación financiera e inclusión.</p></li>
+          </ul>
+          <p class="disclaimer">Este sitio no constituye una oferta pública de inversión ni de valores. Las conversaciones con inversores son privadas y sujetas a la normativa aplicable.</p>
         </div>
       </div>
     </section>
-
-    <!-- ================= 6 · VISIÓN ================= -->
-    <section class="section section-navy" id="vision" aria-label="Visión">
-      <div class="container narrow">
-        <p class="eyebrow eyebrow-light" data-reveal>Hacia dónde vamos</p>
-        <h2 class="title-xl title-light" data-reveal>El sistema operativo del crédito latinoamericano.</h2>
-        <p class="lead lead-light" data-reveal>
-          Nuestra tesis es simple: el mercado financiero alternativo de la región no necesita
-          desaparecer — necesita profesionalizarse. Trabajamos para que cada prestamista de
-          Latinoamérica tenga acceso a formación, estructura, tecnología y capital, y para
-          construir la primera incubadora de empresas financieras de la región.
-        </p>
-      </div>
-      <div class="container horizons">
-        <article class="horizon" data-horizon="left">
-          <span class="horizon-plazo">5 años</span>
-          <h3>El ecosistema N°1 de la región.</h3>
-          <p>
-            Ser la plataforma de referencia para profesionalizar y regularizar el crédito
-            alternativo en LATAM: donde un prestamista informal entra y sale convertido en una
-            empresa financiera en regla.
-          </p>
-        </article>
-        <article class="horizon" data-horizon="right">
-          <span class="horizon-plazo">10 años</span>
-          <h3>Finanzas con inteligencia, lideradas por personas.</h3>
-          <p>
-            Ser líderes internacionales en soluciones financieras potenciadas por inteligencia
-            artificial — tecnología que amplifica el criterio de gestores y empresarios
-            financieros, no que los reemplaza. Miles de empresas operando sobre nuestra
-            plataforma, decidiendo mejor y creciendo con respaldo.
-          </p>
-        </article>
-      </div>
-    </section>
-
-    <!-- ================= 7 · CONTACTO ================= -->
-    <section class="section section-warm" id="contacto" aria-label="Contacto institucional">
-      <div class="container contact-grid" data-reveal-group>
+    <section class="section section-paper" id="contacto" aria-labelledby="con-title">
+      <div class="container contact-grid">
         <div class="contact-copy">
-          <p class="eyebrow">Contacto institucional</p>
-          <h2 class="title-xl">¿Querés conocer más sobre el holding?</h2>
-          <p class="lead">
-            Si sos inversor, partner potencial o querés entender mejor cómo trabajamos,
-            escribinos. Respondemos personalmente.
-          </p>
-          <p class="contact-direct">
-            Contacto directo:
-            <a href="mailto:contacto@masactivosholding.com">contacto@masactivosholding.com</a>
-          </p>
+          <p class="eyebrow" data-reveal>Contacto institucional</p>
+          <h2 class="title-xl" id="con-title" data-reveal>Hablemos.</h2>
+          <p class="lead" data-reveal>Cuéntanos quién eres y qué buscas. Cada consulta llega al área que corresponde y la responde una persona del equipo.</p>
+          <ul class="contact-channels"><li>Email: <a href="mailto:holdingmasactivos@xn--estherxfusin-bib.com" data-track="email_contacto">holdingmasactivos@estherxfusión.com</a></li></ul>
+          <ol class="contact-steps">
+            <li><span>1</span>Eliges el motivo de tu consulta y nos cuentas qué necesitas.</li>
+            <li><span>2</span>La consulta llega directamente al área que corresponde.</li>
+            <li><span>3</span>Una persona del equipo te responde por email.</li>
+          </ol>
         </div>
 
-        <form class="contact-form" id="contact-form" novalidate>
-          <div class="field">
-            <label for="f-nombre">Nombre</label>
-            <input id="f-nombre" name="nombre" type="text" autocomplete="name" />
-          </div>
-          <div class="field">
-            <label for="f-email">Email</label>
-            <input id="f-email" name="email" type="email" autocomplete="email" />
+        <form class="contact-form" id="contact-form" action="/api/contacto.php" method="post" novalidate>
+          <fieldset class="field-perfil">
+            <legend>¿Cuál es tu consulta?</legend>
+            <div class="chips">
+              <label class="chip"><input type="radio" name="perfil" value="servicios" required /><span>Quiero conocer los servicios</span></label><label class="chip"><input type="radio" name="perfil" value="empresario"  /><span>Soy empresario financiero</span></label><label class="chip"><input type="radio" name="perfil" value="alianza"  /><span>Quiero desarrollar una alianza estratégica</span></label><label class="chip"><input type="radio" name="perfil" value="inversion"  /><span>Estoy interesado en oportunidades de inversión</span></label><label class="chip"><input type="radio" name="perfil" value="prensa"  /><span>Prensa y comunicación</span></label><label class="chip"><input type="radio" name="perfil" value="otro"  /><span>Otras consultas</span></label>
+            </div>
+            <p class="field-error" id="err-perfil" hidden>Elige el motivo de tu consulta.</p>
+          </fieldset>
+          <div class="field-row">
+            <div class="field">
+              <label for="f-nombre">Nombre y apellido</label>
+              <input id="f-nombre" name="nombre" type="text" autocomplete="name" required maxlength="120" aria-describedby="err-nombre" />
+              <p class="field-error" id="err-nombre" hidden>Escribe tu nombre.</p>
+            </div>
+            <div class="field">
+              <label for="f-email">Email</label>
+              <input id="f-email" name="email" type="email" autocomplete="email" required maxlength="160" aria-describedby="err-email" />
+              <p class="field-error" id="err-email" hidden>Escribe un email válido.</p>
+            </div>
           </div>
           <div class="field-row">
             <div class="field">
-              <label for="f-pais">País</label>
-              <select id="f-pais" name="pais">
-                <option value="" selected>Seleccionar</option>
-                <option>Argentina</option><option>Bolivia</option><option>Chile</option>
-                <option>Colombia</option><option>Costa Rica</option><option>Ecuador</option>
-                <option>El Salvador</option><option>Guatemala</option><option>Honduras</option>
-                <option>México</option><option>Nicaragua</option><option>Panamá</option>
-                <option>Paraguay</option><option>Perú</option><option>República Dominicana</option>
-                <option>Uruguay</option><option>Venezuela</option><option>Otro</option>
-              </select>
+              <label for="f-telefono">Teléfono <span class="opt">(opcional)</span></label>
+              <input id="f-telefono" name="telefono" type="tel" autocomplete="tel" maxlength="40" />
             </div>
             <div class="field">
-              <label for="f-perfil">Perfil</label>
-              <select id="f-perfil" name="perfil">
-                <option value="" selected>Seleccionar</option>
-                <option>Inversor</option>
-                <option>Partner</option>
-                <option>Prensa</option>
-                <option>Otro</option>
+              <label for="f-pais">País</label>
+              <select id="f-pais" name="pais" required aria-describedby="err-pais">
+                <option value="">Seleccionar</option>
+                <option>Argentina</option><option>Bolivia</option><option>Chile</option><option>Colombia</option><option>Costa Rica</option><option>Ecuador</option><option>El Salvador</option><option>España</option><option>Estados Unidos</option><option>Guatemala</option><option>Honduras</option><option>México</option><option>Nicaragua</option><option>Panamá</option><option>Paraguay</option><option>Perú</option><option>República Dominicana</option><option>Uruguay</option><option>Venezuela</option><option>Otro</option>
               </select>
+              <p class="field-error" id="err-pais" hidden>Selecciona tu país.</p>
             </div>
           </div>
           <div class="field">
+            <label for="f-empresa">Empresa u organización <span class="opt">(opcional)</span></label>
+            <input id="f-empresa" name="empresa" type="text" autocomplete="organization" maxlength="160" />
+          </div>
+          <div class="field">
             <label for="f-mensaje">Mensaje</label>
-            <textarea id="f-mensaje" name="mensaje" rows="4"></textarea>
+            <textarea id="f-mensaje" name="mensaje" rows="4" required minlength="10" maxlength="3000" aria-describedby="err-mensaje"></textarea>
+            <p class="field-error" id="err-mensaje" hidden>Cuéntanos en al menos 10 caracteres qué necesitas.</p>
           </div>
+          <div class="hp" aria-hidden="true">
+            <label for="f-web">No completar</label>
+            <input id="f-web" name="web" type="text" tabindex="-1" autocomplete="off" />
+          </div>
+          <input type="hidden" name="t" id="f-t" value="" />
           <div class="field-consent">
-            <input id="f-consent" name="consentimiento" type="checkbox" />
-            <label for="f-consent">
-              Acepto la <a href="/privacidad.html">política de privacidad</a> y el tratamiento de
-              mis datos para responder esta consulta.
-            </label>
+            <input id="f-consent" name="consentimiento" type="checkbox" value="si" required aria-describedby="err-consent" />
+            <label for="f-consent">Acepto la <a href="/privacidad.html">política de privacidad</a> y el tratamiento de mis datos para responder esta consulta.</label>
           </div>
+          <p class="field-error" id="err-consent" hidden>Necesitamos tu consentimiento para responderte.</p>
           <div class="form-actions">
-            <button class="btn btn-primary" type="submit" disabled aria-disabled="true" aria-describedby="form-soon">
-              Enviar mensaje
-            </button>
-            <span class="form-soon" id="form-soon" role="note">Próximamente</span>
+            <button class="btn btn-gold" type="submit" id="f-submit">Enviar consulta</button>
           </div>
+          <div class="form-status" id="form-status" role="status" aria-live="polite" tabindex="-1"></div>
         </form>
       </div>
     </section>
   </main>
-
-  <!-- ================= FOOTER ================= -->
   <footer class="footer" aria-label="Pie de página">
     <div class="container footer-grid">
       <div class="footer-brand">
-        <svg width="30" height="30" viewBox="0 0 48 48" fill="none" aria-hidden="true">
-          <defs>
-            <linearGradient id="foot-gold" x1="10" y1="4" x2="38" y2="46" gradientUnits="userSpaceOnUse">
-              <stop stop-color="#C9A961"/><stop offset="1" stop-color="#B8902F"/>
-            </linearGradient>
-          </defs>
-          <rect width="48" height="48" rx="12" fill="url(#foot-gold)"/>
-          <rect x="21" y="12" width="6" height="24" rx="1.5" fill="#0A1F44"/>
-          <rect x="12" y="21" width="24" height="6" rx="1.5" fill="#0A1F44"/>
-        </svg>
-        <p><strong>+Activos Holding</strong> · Profesionalizamos el dinero en Latinoamérica.</p>
+        <a class="footer-logo" href="/"><svg width="34" height="34" viewBox="0 0 48 48" fill="none" aria-hidden="true" focusable="false"><defs><linearGradient id="iso-g2" x1="10" y1="4" x2="38" y2="46" gradientUnits="userSpaceOnUse"><stop stop-color="#C9A961"/><stop offset="1" stop-color="#B8902F"/></linearGradient></defs><rect width="48" height="48" rx="12" fill="url(#iso-g2)"/><rect x="21" y="12" width="6" height="24" rx="1.5" fill="#0A1F44"/><rect x="12" y="21" width="24" height="6" rx="1.5" fill="#0A1F44"/></svg><span>+Activos Holding</span></a>
+        <p class="footer-slogan">Creando libertad.</p>
+        <p class="footer-desc">Formación, estructura, tecnología y capital para el mercado crediticio alternativo de Latinoamérica.</p>
       </div>
-      <p class="footer-eco">
-        <span>Ecosistema:</span>
-        <a href="#academy">Academy</a> · <a href="#financiera">Financiera</a> ·
-        <a href="#legal">Legal &amp; Contable</a> · <a href="#software">Software</a>
-      </p>
-      <p class="footer-legal">
-        <span>Legal:</span>
-        <a href="/privacidad.html">Política de privacidad</a> · <a href="/legal.html">Aviso legal</a>
-      </p>
-      <p class="footer-copy">© 2026 +Activos Holding. Todos los derechos reservados.</p>
+      <nav class="footer-col" aria-label="Unidades de negocio">
+        <p class="footer-title">Ecosistema</p>
+        <ul><li><a href="/#unidad-academy" data-tab-link="academy">+Activos Academy</a></li><li><a href="/#unidad-legal" data-tab-link="legal">+Activos Legal &amp; Contable</a></li><li><a href="/#unidad-tecnologia" data-tab-link="tecnologia">A+ Tecnología</a></li><li><a href="/#unidad-financiera" data-tab-link="financiera">+Activos Financiera</a></li></ul>
+      </nav>
+      <nav class="footer-col" aria-label="Institucional">
+        <p class="footer-title">Institucional</p>
+        <ul><li><a href="/#ecosistema">Ecosistema</a></li><li><a href="/#tecnologia">Tecnología</a></li><li><a href="/#presencia">Presencia</a></li><li><a href="/#nosotros">Nosotros</a></li><li><a href="/#vision">Visión 2030</a></li><li><a href="/#alianzas">Alianzas e inversores</a></li><li><a href="/#contacto">Contacto</a></li></ul>
+      </nav>
+      <div class="footer-col">
+        <p class="footer-title">Legal</p>
+        <ul>
+          <li><a href="/privacidad.html">Política de privacidad</a></li>
+          <li><a href="/terminos.html">Términos y condiciones</a></li>
+          <li><a href="/legal.html">Aviso legal</a></li>
+        </ul>
+        <p class="footer-title footer-title-gap">Contacto</p><ul><li><a class="footer-email" href="mailto:holdingmasactivos@xn--estherxfusin-bib.com" data-track="email_footer">holdingmasactivos@estherxfusión.com</a></li></ul>
+        
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span data-year>2026</span> +Activos Holding. Todos los derechos reservados.</p>
+      <p>Este sitio no constituye una oferta pública de inversión ni de valores. Las conversaciones con inversores son privadas y sujetas a la normativa aplicable.</p>
     </div>
   </footer>
 </body>
