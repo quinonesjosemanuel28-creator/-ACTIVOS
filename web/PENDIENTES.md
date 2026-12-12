@@ -12,7 +12,7 @@ publicación** (marcados con ⛔).
 | 1 | **Casilla de correo real** | El mail publicado hoy (`contacto@masactivosholding.com`) usa un dominio que **no existe**: todo lo que se escribe ahí rebota. `plusactivosholding.com` **no tiene MX** y la cuenta de Hostinger no tiene plan de correo. | `empresa.json → contacto.email` y config del servidor (ver README) |
 | 2 | **Razón social, CUIT y domicilio legal** | Las páginas de privacidad y aviso legal los necesitan (Ley 25.326). Hoy muestran solo «+Activos Holding». | `empresa.json → legal` |
 | 3 | **Revisión legal del fondeo a terceros** | La Financiera se presenta como «la financiera de las financieras». Confirmar con el equipo legal cómo comunicarlo según el marco de cada país antes de publicarlo. | `empresa.json → unidades[financiera]` |
-| 4 | **Consentimiento de Mailena Argüello y Jonathan Guidi** | Se publican nombre, cargo y una bio de una línea. Si no hay consentimiento, poner `"publicar": false`. | `empresa.json → equipo` |
+| 4 | **Consentimiento del equipo directivo** | Se publican nombre, cargo, foto y bio de José, Alberto, Nahuel y Jonathan, y nombre y cargo de Mailena. Confirmar que todos lo aprobaron. Si no hay consentimiento, poner `"publicar": false`. | `empresa.json → equipo` |
 
 ## Confirmar antes de publicar
 
@@ -31,7 +31,7 @@ publicación** (marcados con ⛔).
 
 - **Fotos de eventos** (14/06/2026 La Plata, 28/11/2026 Buenos Aires) → `src/assets/eventos/` + `comunidad.fotos`.
 - **Testimonios autorizados** → `comunidad.testimonios` con `autorizado: true`. Formato en el JSON.
-- **Retratos** de Mailena Argüello y Jonathan Guidi → `src/assets/fotos/` + campo `foto`.
+- **Retrato** de Mailena Argüello (fondo gris claro, de hombros para arriba, como el resto) → `src/assets/fotos/` + campo `foto`.
 - **Capturas reales del software** → hoy el panel es una vista ilustrativa rotulada como tal.
 - **WhatsApp y redes oficiales** → `contacto.whatsapp`, `contacto.redes`.
 - **ID de GA4** → `analitica.ga4`. Al activarlo, actualizar la sección 6 de `privacidad.html`.

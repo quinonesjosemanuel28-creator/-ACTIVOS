@@ -585,7 +585,7 @@ button { font: inherit; color: inherit; }
   .tec-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--s-8); }
   .pres-grid { grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr); gap: var(--s-8); }
   .founder-grid { grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: 56px; }
-  .leaders { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px 32px; }
+  .leaders { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px 32px; }
   .leader-photo { max-width: none; }
   .community { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); }
   .events { grid-template-columns: 1fr 1fr; }
@@ -613,6 +613,7 @@ button { font: inherit; color: inherit; }
   .nav-menu a.active::after { transform: scaleX(1); }
   .nav-cta-item { margin: 0 0 0 6px; }
   .nav-cta { width: auto; }
+  .leaders { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 40px 28px; }
 }
 
 /* ---------- 10 · Movimiento reducido ---------- */
