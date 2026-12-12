@@ -631,8 +631,8 @@
   "legal": {
     "razonSocial": "Esther X Fusión S.A.",
     "cuit": "30-71857809-0",
-    "domicilio": "",
-    "validar": true,
-    "notaValidacion": "Razón social y CUIT confirmados por el fundador (12/12/2026). Falta el domicilio legal para el aviso legal y la política de privacidad."
+    "domicilio": "C. 49 621, B1900 La Plata, Provincia de Buenos Aires",
+    "validar": false,
+    "notaValidacion": "Razón social, CUIT y domicilio legal confirmados por el fundador (12/12/2026)."
   }
 }
