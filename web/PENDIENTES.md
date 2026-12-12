@@ -18,7 +18,7 @@ publicación** (marcados con ⛔).
 
 | # | Qué | Dato publicado | Nota |
 |---|---|---|---|
-| 5 | Prestamistas en el ecosistema | **+300** | Fuente: declaración del fundador (oct 2026). Reemplaza al **+200** de la web de julio. Definir criterio de conteo (activos, históricos o comunidad) y fijarlo con la base de Academy. |
+| 5 | Resultados principales (dic 2026) | **+350** prestamistas profesionalizados · **+50** empresas financieras constituidas · **+15** empresas fondeadas · **SaaS** en expansión internacional | Fuente: el fundador, 12/12/2026 (reemplaza el +300 de oct 2026). Respaldar cada número con su registro (Academy, Legal & Contable, Financiera). El de fondeo requiere revisión legal. El del SaaS conviene cuantificarlo (financieras que lo usan y países). |
 | 6 | Clientes de la operación financiera propia | **+1.000** | Del relato del fundador. Confirmar que es publicable y si es acumulado. |
 | 7 | Año de constitución de la sociedad | **2023** | Del relato de la historia con Alberto Rojas. Confirmar año de la S.A. y de la financiera. |
 | 8 | Lanzamiento nacional e internacional de Academy | **2025** | Inferido del copy de julio 2026 («hace un año dimos el salto»). |

@@ -1,6 +1,6 @@
 {
   "_leeme": "Fuente única de datos corporativos del sitio. El HTML se genera en el build desde este archivo (ver plugins/render-html.js). No dupliques valores en el HTML: cambialos acá. 'validar: true' marca datos que deben confirmarse antes de publicar; el build los lista en consola.",
-  "_actualizado": "2026-12-11",
+  "_actualizado": "2026-12-12",
   "org": {
     "nombre": "+Activos Holding",
     "nombreCorto": "Activos",
@@ -46,54 +46,90 @@
   },
   "metricas": [
     {
+      "id": "prestamistas",
+      "nivel": "principal",
+      "unidad": "academy",
+      "prefijo": "+",
+      "valor": 350,
+      "sufijo": "",
+      "etiqueta": "prestamistas profesionalizados",
+      "detalle": "Formados con el método de +Activos, que nació de operar carteras reales.",
+      "fuente": "Fundador, dic 2026 (reemplaza +300 de oct 2026)",
+      "fecha": "2026-12",
+      "validar": true,
+      "notaValidacion": "Definir el criterio de conteo (alumnos que completaron un programa, activos o históricos) y respaldarlo con la base de Academy."
+    },
+    {
+      "id": "empresas",
+      "nivel": "principal",
+      "unidad": "legal",
+      "prefijo": "+",
+      "valor": 50,
+      "sufijo": "",
+      "etiqueta": "empresas financieras constituidas",
+      "detalle": "Sociedades creadas dentro del ecosistema, con contratos, pagarés y contabilidad en regla.",
+      "fuente": "Fundador, dic 2026",
+      "fecha": "2026-12",
+      "validar": true,
+      "notaValidacion": "Respaldar con el registro de constituciones de Legal & Contable."
+    },
+    {
+      "id": "saas",
+      "nivel": "principal",
+      "unidad": "tecnologia",
+      "texto": "SaaS",
+      "etiqueta": "propio, en expansión internacional",
+      "detalle": "La plataforma de gestión de cartera que usan las financieras del ecosistema, hoy en expansión fuera de Argentina.",
+      "fuente": "Fundador, dic 2026",
+      "fecha": "2026-12",
+      "validar": true,
+      "notaValidacion": "Cuantificar: cantidad de financieras que usan el software y en qué países. Con ese número este indicador pasa a ser una cifra."
+    },
+    {
+      "id": "fondeo",
+      "nivel": "principal",
+      "unidad": "financiera",
+      "prefijo": "+",
+      "valor": 15,
+      "sufijo": "",
+      "etiqueta": "empresas financieras fondeadas",
+      "detalle": "Financieras del ecosistema que accedieron a capital para hacer crecer su cartera.",
+      "fuente": "Fundador, dic 2026",
+      "fecha": "2026-12",
+      "validar": true,
+      "notaValidacion": "Revisión legal antes de publicar (fondeo a terceros, marco regulatorio de cada país)."
+    },
+    {
       "id": "trayectoria",
+      "nivel": "secundaria",
       "prefijo": "+",
       "valor": 8,
-      "sufijo": "",
-      "etiqueta": "años operando en el negocio financiero",
-      "fuente": "Perfil del fundador: trayectoria construida en 8 años (ago 2026)",
+      "sufijo": " años",
+      "etiqueta": "operando crédito alternativo",
+      "fuente": "Perfil del fundador (ago 2026)",
       "fecha": "2026-08",
       "validar": false
     },
     {
-      "id": "prestamistas",
-      "prefijo": "+",
-      "valor": 300,
-      "sufijo": "",
-      "etiqueta": "prestamistas y empresarios financieros en el ecosistema",
-      "fuente": "Declaración del fundador (oct 2026). Reemplaza al +200 de la web de julio.",
-      "fecha": "2026-10",
-      "validar": true,
-      "notaValidacion": "Definir el criterio de conteo (alumnos activos, históricos o comunidad) y fijar el número con la base de Academy."
-    },
-    {
       "id": "clientes",
+      "nivel": "secundaria",
       "prefijo": "+",
       "valor": 1000,
       "sufijo": "",
-      "etiqueta": "clientes atendidos por la operación financiera propia",
-      "fuente": "Historia del fundador: la financiera de +Activos escaló a más de 1.000 clientes",
+      "etiqueta": "clientes atendidos por la operación propia",
+      "fuente": "Historia del fundador",
       "fecha": "2026-08",
       "validar": true,
       "notaValidacion": "Confirmar que se puede publicar y si es acumulado histórico."
     },
     {
       "id": "paises",
+      "nivel": "secundaria",
       "prefijo": "",
       "valor": 3,
       "sufijo": "",
-      "etiqueta": "países con clientes y aliados legales: Argentina, Colombia y México",
-      "fuente": "Áreas de expansión Colombia (nov 2026) y México (dic 2026)",
-      "fecha": "2026-12",
-      "validar": false
-    },
-    {
-      "id": "unidades",
-      "prefijo": "",
-      "valor": 4,
-      "sufijo": "",
-      "etiqueta": "unidades de negocio integradas",
-      "fuente": "Estructura del holding: Academy, Legal & Contable, Tecnología, Financiera",
+      "etiqueta": "países: Argentina, Colombia y México",
+      "fuente": "Expansión Colombia (nov 2026) y México (dic 2026)",
       "fecha": "2026-12",
       "validar": false
     }
@@ -410,7 +446,7 @@
     {
       "periodo": "2026",
       "titulo": "El holding regional",
-      "texto": "Primer encuentro presencial de la comunidad (junio, La Plata), lanzamiento en Colombia, equipo legal en México y estructura directiva propia.",
+      "texto": "Primer encuentro presencial de la comunidad en La Plata, encuentro de cierre de año en Buenos Aires, lanzamiento en Colombia, equipo legal en México y estructura directiva propia.",
       "validar": false
     }
   ],

@@ -121,23 +121,37 @@ export function hero(d) {
     </section>`;
 }
 
-/* ---------------- 02 · Cifras ---------------- */
+/* ---------------- 02 · Resultados (impacto en cifras) ---------------- */
+function valorMetrica(m) {
+  if (m.texto) return `<span class="metric-word">${esc(m.texto)}</span>`;
+  return `<span class="metric-prefix">${esc(m.prefijo)}</span><span class="metric-num" data-count-to="${m.valor}">${miles(m.valor)}</span>${m.sufijo ? `<span class="metric-suffix">${esc(m.sufijo)}</span>` : ''}`;
+}
+
 export function cifras(d) {
+  const principales = d.metricas.filter((m) => m.nivel === 'principal');
+  const secundarias = d.metricas.filter((m) => m.nivel === 'secundaria');
   return `<section class="section section-cifras" id="cifras" aria-labelledby="cifras-title">
       <div class="container">
-        <div class="section-head">
+        <div class="section-head section-head-wide">
           <p class="eyebrow" data-reveal>Nuestro impacto en cifras</p>
-          <h2 class="title-lg" id="cifras-title" data-reveal>Lo que ya está construido.</h2>
+          <h2 class="title-xl" id="cifras-title" data-reveal>Resultados, no promesas.</h2>
+          <p class="lead" data-reveal>Cada unidad del holding tiene un resultado medible. Esto es lo que el ecosistema ya construyó, etapa por etapa.</p>
         </div>
-        <dl class="metrics" id="metrics">
-          ${d.metricas
-            .map(
-              (m) => `<div class="metric" data-reveal>
-            <dt>${esc(m.etiqueta)}</dt>
-            <dd><span class="metric-prefix">${esc(m.prefijo)}</span><span class="metric-num" data-count-to="${m.valor}">${miles(m.valor)}</span>${esc(m.sufijo)}</dd>
-          </div>`,
-            )
+        <ol class="results" data-reveal-group>
+          ${principales
+            .map((m, i) => {
+              const u = unidadPorId(d, m.unidad);
+              return `<li class="result" style="--c:${u.color};--c-ink:${u.colorTexto}">
+            <p class="result-unit"><span class="result-step">${String(i + 1).padStart(2, '0')}</span>${esc(u.nombre)} · ${esc(u.rol)}</p>
+            <p class="result-value">${valorMetrica(m)}</p>
+            <p class="result-label">${esc(m.etiqueta)}</p>
+            <p class="result-detail">${esc(m.detalle)}</p>
+          </li>`;
+            })
             .join('')}
+        </ol>
+        <dl class="results-secondary" data-reveal>
+          ${secundarias.map((m) => `<div><dt>${esc(m.etiqueta)}</dt><dd>${valorMetrica(m)}</dd></div>`).join('')}
         </dl>
         <p class="metrics-note">Datos internos de ${esc(d.org.nombre)}, actualizados a ${fechaLarga(d._actualizado)}.</p>
       </div>
