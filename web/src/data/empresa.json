@@ -629,10 +629,10 @@
     }
   ],
   "legal": {
-    "razonSocial": "",
-    "cuit": "",
+    "razonSocial": "Esther X Fusión S.A.",
+    "cuit": "30-71857809-0",
     "domicilio": "",
     "validar": true,
-    "notaValidacion": "Completar razón social, CUIT y domicilio legal para el aviso legal y la política de privacidad."
+    "notaValidacion": "Razón social y CUIT confirmados por el fundador (12/12/2026). Falta el domicilio legal para el aviso legal y la política de privacidad."
   }
 }

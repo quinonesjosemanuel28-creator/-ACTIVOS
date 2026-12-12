@@ -762,7 +762,7 @@ export function footer(d) {
       </div>
     </div>
     <div class="container footer-bottom">
-      <p>© <span data-year>${year}</span> ${esc(d.org.nombre)}. Todos los derechos reservados.</p>
+      <p>© <span data-year>${year}</span> ${esc(d.org.nombre)}. Todos los derechos reservados.${d.legal.razonSocial ? ` Titular: ${esc(d.legal.razonSocial)}${d.legal.cuit ? ` · CUIT ${esc(d.legal.cuit)}` : ''}.` : ''}</p>
       <p>${esc(d.alianzas.aviso)}</p>
     </div>
   </footer>`;
