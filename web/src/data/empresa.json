@@ -482,28 +482,7 @@
     ],
     "testimonios": [],
     "testimoniosNota": "Vacío a propósito: solo se publican testimonios con autorización firmada. Formato: { nombre, empresa, ciudad, texto, foto, autorizado: true }.",
-    "fotos": [
-      {
-        "id": "encuentro-nov-2026",
-        "rol": "portada",
-        "archivo": "encuentro-nov-2026",
-        "ancho": 1600,
-        "alto": 806,
-        "alt": "Foto grupal de la comunidad de +Activos en el encuentro de cierre de año en Buenos Aires, con alumnos sosteniendo certificados de formalización",
-        "pie": "Encuentro de cierre de año de la comunidad · Buenos Aires, noviembre de 2026"
-      },
-      {
-        "id": "certificado-gayoso",
-        "rol": "impacto",
-        "archivo": "certificado-gayoso",
-        "ancho": 900,
-        "alto": 675,
-        "alt": "José Manuel Quiñones y Alberto Rojas entregan a Roberto Gayoso el certificado de formalización de Puente Financiero Capital SAS",
-        "pie": "Roberto Gayoso recibe el certificado de formalización de Puente Financiero Capital SAS",
-        "validar": true,
-        "notaValidacion": "Confirmar consentimiento de Roberto Gayoso para publicar su foto, su nombre y el de su empresa."
-      }
-    ]
+    "fotos": []
   },
   "vision2030": [
     {
