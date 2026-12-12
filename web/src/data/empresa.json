@@ -377,7 +377,7 @@
       "id": "AR",
       "nombre": "Argentina",
       "nivel": "operativa",
-      "detalle": "Sede del holding. Operación financiera propia, equipo, Academy y servicio legal y contable. Concentra cerca del 80% de la comunidad.",
+      "detalle": "Donde nació y se validó el modelo. Sede del holding, operación financiera propia y las cuatro unidades de negocio en funcionamiento.",
       "fuente": "Business Bootcamp (nov 2026)",
       "validar": false
     },
@@ -385,7 +385,7 @@
       "id": "CO",
       "nombre": "Colombia",
       "nivel": "comercial",
-      "detalle": "Lanzamiento comercial en noviembre de 2026, con representante legal y contable en Cali para constituir empresas y estructurar pagarés.",
+      "detalle": "Constitución de empresas financieras, pagarés y estructura legal y contable, con un equipo aliado en Cali.",
       "fuente": "Expansión Colombia (nov 2026)",
       "validar": false
     },
@@ -393,14 +393,14 @@
       "id": "MX",
       "nombre": "México",
       "nivel": "comercial",
-      "detalle": "Clientes de la comunidad y equipo legal y contable aliado (diciembre de 2026) para constitución de sociedades, contratos y pagarés.",
+      "detalle": "Constitución de sociedades, contratos y pagarés adaptados a la normativa local, con un equipo legal y contable aliado.",
       "fuente": "Expansión México (dic 2026)",
       "validar": false
     }
   ],
   "nivelesPresencia": {
-    "operativa": "Presencia operativa",
-    "comercial": "Presencia comercial con aliados locales",
+    "operativa": "Casa matriz",
+    "comercial": "Operación con aliados locales",
     "desarrollo": "Expansión en desarrollo",
     "futuro": "Mercado estratégico futuro"
   },

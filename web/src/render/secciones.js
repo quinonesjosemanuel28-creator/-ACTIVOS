@@ -401,8 +401,8 @@ export function presencia(d) {
       <div class="container pres-grid">
         <div class="pres-copy">
           <p class="eyebrow" data-reveal>Presencia y expansión internacional</p>
-          <h2 class="title-xl" id="pres-title" data-reveal>Una visión regional, respaldada por avances reales.</h2>
-          <p class="lead" data-reveal>Empezamos en Argentina y llevamos el modelo a los mercados donde ya tenemos comunidad y aliados legales locales.</p>
+          <h2 class="title-xl" id="pres-title" data-reveal>Un modelo probado, listo para la región.</h2>
+          <p class="lead" data-reveal>El modelo se construyó y se validó en Argentina. Hoy lo replicamos en la región junto a equipos legales y contables locales, para que cada empresario financiero opere con la estructura que exige su país.</p>
           <ul class="countries" data-reveal-group>
             ${d.paises
               .map(
@@ -414,7 +414,7 @@ export function presencia(d) {
               )
               .join('')}
           </ul>
-          <p class="pres-note">La presencia comercial indica clientes y aliados locales; no implica una sociedad constituida en ese país.</p>
+          <p class="pres-note">En cada país trabajamos con estudios legales y contables locales, para que la estructura de cada empresa cumpla con la normativa vigente.</p>
         </div>
         <figure class="map" data-reveal>
           <svg class="map-svg" viewBox="${MAPA.viewBox}" role="img" aria-labelledby="map-title" focusable="false">
