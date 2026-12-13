@@ -103,6 +103,8 @@ Configuración en el servidor (una sola vez):
    (al lado de `public_html`, no adentro) y completar remitente y destinos.
 3. Cargar la casilla pública en `empresa.json → contacto.email` y rebuildear.
 
+Desde el 13/12/2026 el sitio publica `public/api/contacto-config.php` con remitente y destino `contacto@plusactivosholding.com` (solo direcciones; el envío usa `mail()` del hosting, sin contraseña). Un `contacto-config.php` en `activos-privado/` pisa esos valores.
+
 Sin configuración el formulario igual funciona: registra la consulta en el CSV, no envía email.
 
 ## Analítica

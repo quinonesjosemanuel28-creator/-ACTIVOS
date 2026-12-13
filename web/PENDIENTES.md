@@ -9,7 +9,6 @@ publicación** (marcados con ⛔).
 
 | # | Qué | Por qué | Dónde se carga |
 |---|---|---|---|
-| 1 | **Configurar el formulario en el servidor** | El mail público ya está: `holdingmasactivos@estherxfusión.com` (dominio con tilde, verificado con MX de Google Workspace el 12/12). Falta subir `contacto-config.php` al servidor (ver README) para que el formulario reenvíe las consultas a esa casilla; mientras tanto las guarda en el registro privado. Ojo: sin tilde (`estherxfusion.com`) el dominio no existe. | Servidor: `activos-privado/contacto-config.php` |
 | 3 | **Revisión legal del fondeo a terceros** | La Financiera se presenta como «la financiera de las financieras». Confirmar con el equipo legal cómo comunicarlo según el marco de cada país antes de publicarlo. | `empresa.json → unidades[financiera]` |
 | 4 | **Consentimiento del equipo directivo** | Se publican nombre, cargo, foto y bio de José, Alberto, Nahuel y Jonathan. Confirmar que todos lo aprobaron. Mailena Argüello está cargada pero oculta (`"publicar": false`) por decisión del 12/12. Si no hay consentimiento, poner `"publicar": false`. | `empresa.json → equipo` |
 
