@@ -55,6 +55,11 @@ $config = [
     'remitente'  => '',          // From: debe ser del dominio del sitio
     'max_por_hora' => 5,
 ];
+// Valores por defecto publicados con el sitio (solo direcciones, sin secretos).
+if (is_file(__DIR__ . '/contacto-config.php')) {
+    $config = array_merge($config, (array) require __DIR__ . '/contacto-config.php');
+}
+// La configuración privada del servidor, si existe, pisa a la publicada.
 if (is_file($dirPrivado . '/contacto-config.php')) {
     $config = array_merge($config, (array) require $dirPrivado . '/contacto-config.php');
 }
@@ -162,7 +167,8 @@ if ($destino !== '' && $config['remitente'] !== '') {
         'Content-Type: text/plain; charset=UTF-8',
         'X-Mailer: activos-web',
     ];
-    $enviado = @mail($destino, '=?UTF-8?B?' . base64_encode($asunto) . '?=', $cuerpo, implode("\r\n", $headers));
+    // -f fija el remitente del sobre en la casilla del dominio (alinea SPF/DMARC).
+    $enviado = @mail($destino, '=?UTF-8?B?' . base64_encode($asunto) . '?=', $cuerpo, implode("\r\n", $headers), '-f' . $config['remitente']);
 }
 
 if (!$guardado && !$enviado) {
