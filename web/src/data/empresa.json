@@ -33,8 +33,8 @@
     "notaValidacion": "Misión, visión y valores redactados a partir del propósito declarado. No hay un documento oficial firmado: confirmar o reemplazar por la versión del Manual de Marca."
   },
   "contacto": {
-    "email": "holdingmasactivos@estherxfusión.com",
-    "emailNota": "Verificado el 12/12/2026: el dominio estherxfusión.com (con tilde; en ASCII xn--estherxfusin-bib.com) tiene MX de Google Workspace. Sin tilde (estherxfusion.com) NO existe. Los enlaces mailto usan la forma ASCII para que funcionen en todos los clientes.",
+    "email": "contacto@plusactivosholding.com",
+    "emailNota": "Casilla del dominio en Hostinger, creada el 13/12/2026; el formulario envía a la misma casilla. Elegido por el fundador el 13/12/2026 (antes holdingmasactivos@estherxfusión.com).",
     "whatsapp": "",
     "redes": [],
     "endpoint": "/api/contacto.php",
